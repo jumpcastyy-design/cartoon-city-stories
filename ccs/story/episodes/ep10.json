@@ -6,8 +6,8 @@
  "beats": [
   {
    "location": "estufa",
-   "time": "night",
-   "mood": "suspense",
+   "time": "dawn",
+   "mood": "mystery",
    "camera": {
     "type": "close",
     "move": "zoom_punch",
@@ -36,8 +36,8 @@
   },
   {
    "location": "estufa",
-   "time": "night",
-   "mood": "sad",
+   "time": "dawn",
+   "mood": "warm",
    "camera": {
     "type": "medium",
     "move": "slow_zoom",
@@ -65,7 +65,7 @@
   },
   {
    "location": "estufa",
-   "time": "night",
+   "time": "dawn",
    "mood": "warm",
    "camera": {
     "type": "two_shot",
@@ -101,8 +101,8 @@
   },
   {
    "location": "estufa",
-   "time": "night",
-   "mood": "sad",
+   "time": "dawn",
+   "mood": "tense",
    "camera": {
     "type": "close",
     "move": "push_in",
@@ -132,7 +132,7 @@
   },
   {
    "location": "estufa",
-   "time": "night",
+   "time": "dawn",
    "mood": "mystery",
    "camera": {
     "type": "medium",
@@ -164,7 +164,7 @@
   },
   {
    "location": "estufa",
-   "time": "night",
+   "time": "dawn",
    "mood": "sad",
    "camera": {
     "type": "close",
@@ -193,7 +193,7 @@
   },
   {
    "location": "estufa",
-   "time": "night",
+   "time": "dawn",
    "mood": "mystery",
    "camera": {
     "type": "close",
