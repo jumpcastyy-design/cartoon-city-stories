@@ -120,6 +120,22 @@ CHARACTERS = [
             "extras": ["fedora", "shadow_face", "scarf"], "scarf_color": "#3d4045",
         },
     },
+    {
+        "id": "rui", "name": "Rui Vargas", "age": 56, "role": "Pai do Teo (o Homem do Chapéu, sem o chapéu)",
+        "personality": "Calado, paciente, protetor. Fala pouco e com cuidado, como quem guardou palavras durante anos.",
+        "voice_style": "Grave, lento, frases curtas.",
+        "backstory": "Engenheiro do laboratório de águas da Lúmen. Em 2006 descobriu que a empresa enterrava lixo "
+                     "tóxico sob o Parque dos Ipês. Fugiu com a família, entregou o filho à Helena e viveu escondido "
+                     "na estufa abandonada durante vinte anos, a vigiar o Teo de longe.",
+        "first_episode": 10,
+        "appearance": {
+            "body": "adult", "height": 1.08, "skin": "#d3a07c", "hair_style": "messy", "hair_color": "#6f6a66",
+            "eye_color": "#a0662a", "top": {"style": "coat", "color": "#5d6168", "accent": "#3d4045"},
+            "bottom": {"style": "pants", "color": "#2d2f33"}, "shoes": "#1a1a1a",
+            "extras": ["beard", "wrinkles", "scarf", "thick_brows"], "beard_color": "#8a847e",
+            "scarf_color": "#3d4045",
+        },
+    },
 ]
 
 RELATIONSHIPS = [

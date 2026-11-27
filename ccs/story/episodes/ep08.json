@@ -1,0 +1,817 @@
+{
+ "number": 8,
+ "title": "O POLICIAL ME CONTOU QUEM MANDOU ENCERRAR O CASO!",
+ "logline": "O Matias revela que a ordem para encerrar o caso veio da prefeitura a pedido do diretor da Lúmen. Com a ajuda do Bruno, o Teo destrava o relógio da torre — mas a gaveta secreta está vazia.",
+ "target_duration": 100,
+ "beats": [
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "tense",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "angry"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Roubaram a única foto que eu tinha do meu pai. Então fui direto à polícia.",
+    "delivery": "hook",
+    "emphasis": [
+     "Roubaram"
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "transition": "cut",
+   "id": "b01"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "tense",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "facing": "right",
+     "expression": "worried"
+    },
+    {
+     "id": "matias",
+     "x": 0.7,
+     "facing": "left",
+     "action": "cross_arms",
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O Agente Matias ouviu tudo calado. Depois fechou a porta do gabinete.",
+    "delivery": "serious",
+    "emphasis": [
+     "porta"
+    ]
+   },
+   "sfx": [
+    "door_creak"
+   ],
+   "transition": "cut",
+   "id": "b02"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "matias"
+   },
+   "cast": [
+    {
+     "id": "matias",
+     "x": 0.5,
+     "action": "look_around",
+     "expression": "worried"
+    }
+   ],
+   "narration": {
+    "speaker": "matias",
+    "text": "Ele disse: a ordem pra encerrar o seu caso veio da prefeitura.",
+    "delivery": "dialog",
+    "emphasis": [
+     "prefeitura"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "matias",
+   "id": "b03"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "zoom_punch",
+    "focus": "matias"
+   },
+   "cast": [
+    {
+     "id": "matias",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "matias",
+    "text": "A pedido do diretor da Lúmen.",
+    "delivery": "suspense",
+    "emphasis": [
+     "diretor"
+    ]
+   },
+   "sfx": [
+    "sting"
+   ],
+   "transition": "cut",
+   "speaker": "matias",
+   "id": "b04"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "mystery",
+   "prop": "note",
+   "narration": {
+    "speaker": "teo",
+    "text": "Então tirou uma pasta escondida atrás do arquivo. Uma cópia que ele guardou por vinte anos.",
+    "delivery": "mystery",
+    "emphasis": [
+     "vinte"
+    ]
+   },
+   "sfx": [
+    "paper"
+   ],
+   "transition": "cut",
+   "prop_text": "Cópia — Processo 17/2006",
+   "id": "b05"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "hope",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele também nunca tinha desistido.",
+    "delivery": "serious",
+    "emphasis": [
+     "desistido"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b06"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "warm",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.25,
+     "facing": "right"
+    },
+    {
+     "id": "matias",
+     "x": 0.5,
+     "facing": "right",
+     "expression": "happy"
+    },
+    {
+     "id": "helena",
+     "x": 0.76,
+     "action": "walk_in",
+     "from": "right",
+     "facing": "left",
+     "expression": "worried"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Foi aí que a Doutora Helena entrou. Os dois se conheciam desde a escola.",
+    "delivery": "mystery",
+    "emphasis": [
+     "escola"
+    ]
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "transition": "cut",
+   "id": "b07"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "sad",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "helena"
+   },
+   "cast": [
+    {
+     "id": "helena",
+     "x": 0.5,
+     "action": "sigh",
+     "expression": "sad"
+    }
+   ],
+   "narration": {
+    "speaker": "helena",
+    "text": "Ela contou tudo o que sabia. Da noite da chuva até a carta.",
+    "delivery": "dialog",
+    "emphasis": [
+     "carta"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "helena",
+   "id": "b08"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "tense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "matias"
+   },
+   "cast": [
+    {
+     "id": "matias",
+     "x": 0.5,
+     "action": "nod",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "matias",
+    "text": "O Matias disse: com o seu depoimento, eu reabro o caso. Mas preciso de provas.",
+    "delivery": "dialog",
+    "emphasis": [
+     "provas"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "matias",
+   "id": "b09"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "pan_left",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "think",
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Provas. O meu pai deve ter escondido alguma coisa. Mas onde?",
+    "delivery": "serious",
+    "emphasis": [
+     "onde"
+    ]
+   },
+   "sfx": [],
+   "transition": "whip",
+   "id": "b10"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "mystery",
+   "prop": "clock",
+   "narration": {
+    "speaker": "teo",
+    "text": "O relógio dele estava parado nas três. A torre também. Não podia ser coincidência.",
+    "delivery": "mystery",
+    "emphasis": [
+     "coincidência"
+    ]
+   },
+   "sfx": [
+    "clock_tick"
+   ],
+   "transition": "cut",
+   "id": "b11"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "neutral",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "action": "walk_in",
+     "from": "left",
+     "facing": "right"
+    },
+    {
+     "id": "bruno",
+     "x": 0.7,
+     "action": "cross_arms",
+     "facing": "left",
+     "expression": "suspicious"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Pra mexer na torre, eu precisava de alguém que entendesse de engrenagens.",
+    "delivery": "serious",
+    "emphasis": [
+     "engrenagens"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b12"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "tense",
+   "camera": {
+    "type": "medium",
+    "move": "zoom_punch",
+    "focus": "bruno"
+   },
+   "cast": [
+    {
+     "id": "bruno",
+     "x": 0.5,
+     "action": "cross_arms",
+     "expression": "angry"
+    }
+   ],
+   "narration": {
+    "speaker": "bruno",
+    "text": "O Bruno cruzou os braços: aqui a gente não ajuda estranho.",
+    "delivery": "dialog",
+    "emphasis": [
+     "estranho"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "bruno",
+   "id": "b13"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "funny",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "bruno",
+     "x": 0.3,
+     "facing": "right",
+     "expression": "surprised"
+    },
+    {
+     "id": "celeste",
+     "x": 0.7,
+     "action": "hands_hips",
+     "facing": "left",
+     "expression": "angry"
+    }
+   ],
+   "narration": {
+    "speaker": "celeste",
+    "text": "Até a Dona Celeste aparecer com as mãos na cintura: ele não é estranho. É vizinho.",
+    "delivery": "funny",
+    "emphasis": [
+     "vizinho"
+    ]
+   },
+   "sfx": [
+    "pop"
+   ],
+   "transition": "cut",
+   "speaker": "celeste",
+   "id": "b14"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "funny",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "bruno"
+   },
+   "cast": [
+    {
+     "id": "bruno",
+     "x": 0.5,
+     "action": "shrug",
+     "expression": "tired"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O Bruno suspirou e foi buscar a caixa de ferramentas.",
+    "delivery": "funny",
+    "emphasis": [
+     "ferramentas"
+    ]
+   },
+   "sfx": [],
+   "transition": "dip",
+   "id": "b15"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "tilt_up"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "hold": "flashlight",
+     "expression": "determined"
+    },
+    {
+     "id": "bruno",
+     "x": 0.7,
+     "expression": "neutral"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "À meia-noite, subimos na torre do relógio.",
+    "delivery": "suspense",
+    "emphasis": [
+     "meia-noite"
+    ]
+   },
+   "sfx": [
+    "wind",
+    "clock_tick"
+   ],
+   "transition": "cut",
+   "id": "b16"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "bruno"
+   },
+   "cast": [
+    {
+     "id": "bruno",
+     "x": 0.5,
+     "action": "knock",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O Bruno destravou a engrenagem. E o ponteiro se mexeu pela primeira vez em vinte anos.",
+    "delivery": "suspense",
+    "emphasis": [
+     "mexeu"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b17"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "prop": "clock",
+   "narration": {
+    "speaker": "teo",
+    "text": "Quando ele parou de novo nas três... ouvimos um clique.",
+    "delivery": "suspense",
+    "emphasis": [
+     "clique"
+    ]
+   },
+   "sfx": [
+    "unlock"
+   ],
+   "transition": "flash",
+   "id": "b18"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "surprised",
+     "hold": "flashlight"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Atrás do mostrador, uma gaveta escondida se abriu.",
+    "delivery": "mystery",
+    "emphasis": [
+     "gaveta"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b19"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Estava vazia.",
+    "delivery": "suspense",
+    "emphasis": [
+     "vazia"
+    ]
+   },
+   "sfx": [
+    "low_sting"
+   ],
+   "transition": "cut",
+   "id": "b20"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "slow_zoom"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.75,
+     "action": "walk_out",
+     "to": "right",
+     "delay": 1.2
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Alguém tinha chegado antes. E lá embaixo, na praça, uma sombra de chapéu ia embora.",
+    "delivery": "suspense",
+    "emphasis": [
+     "chapéu"
+    ]
+   },
+   "sfx": [
+    "wind"
+   ],
+   "transition": "dip",
+   "id": "b21"
+  },
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele tinha as provas. Agora eu precisava dele.",
+    "delivery": "serious",
+    "emphasis": [
+     "provas"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "cut",
+   "id": "b22",
+   "end_hold": 2.4
+  }
+ ],
+ "music": [
+  {
+   "from": "b01",
+   "track": "tension"
+  },
+  {
+   "from": "b05",
+   "track": "mystery"
+  },
+  {
+   "from": "b07",
+   "track": "warm"
+  },
+  {
+   "from": "b09",
+   "track": "tension"
+  },
+  {
+   "from": "b12",
+   "track": "city"
+  },
+  {
+   "from": "b14",
+   "track": "funny"
+  },
+  {
+   "from": "b16",
+   "track": "tension"
+  },
+  {
+   "from": "b19",
+   "track": "mystery"
+  },
+  {
+   "from": "b20",
+   "track": "tension"
+  }
+ ],
+ "end_card": {
+  "text": "CONTINUA…",
+  "sub": "O homem do chapéu vai devolver as provas?"
+ },
+ "continuity": {
+  "summary": "O Agente Matias revelou que a ordem para encerrar o caso Vargas veio da prefeitura, a pedido do diretor da Lúmen, e mostrou uma cópia do processo que guardou durante vinte anos. A Dra. Helena chegou e deu o seu depoimento; o Matias pode reabrir o caso, mas precisa de provas. O Teo percebeu que o relógio parado nas três e a torre parada nas três estão ligados. O Bruno recusou ajudar um 'estranho' até a Dona Celeste dizer que o Teo é vizinho. À meia-noite, o Bruno destravou o relógio da torre; ao voltar às três, abriu-se uma gaveta secreta — vazia. Na praça, o Homem do Chapéu afastava-se: ele tem as provas.",
+  "events": [
+   {
+    "description": "A ordem para encerrar o caso Vargas veio da prefeitura, a pedido do diretor da Lúmen.",
+    "characters": [
+     "matias",
+     "teo"
+    ],
+    "location": "delegacia_int",
+    "importance": 3
+   },
+   {
+    "description": "O Matias guardou uma cópia do processo 17/2006; com o depoimento da Helena pode reabrir o caso, se houver provas.",
+    "characters": [
+     "matias",
+     "helena",
+     "teo"
+    ],
+    "location": "delegacia_int",
+    "importance": 3
+   },
+   {
+    "description": "O Bruno ajudou o Teo depois de a Dona Celeste dizer que ele é vizinho.",
+    "characters": [
+     "bruno",
+     "celeste",
+     "teo"
+    ],
+    "location": "praca_central",
+    "importance": 2
+   },
+   {
+    "description": "Pôr o relógio da torre nas três abre uma gaveta secreta; estava vazia. O Homem do Chapéu levou as provas.",
+    "characters": [
+     "teo",
+     "bruno",
+     "chapeu"
+    ],
+    "location": "praca_central",
+    "importance": 3
+   }
+  ],
+  "relationships": [
+   {
+    "a": "teo",
+    "b": "matias",
+    "kind": "aliados",
+    "strength": 60,
+    "notes": "Vai reabrir o caso."
+   },
+   {
+    "a": "teo",
+    "b": "bruno",
+    "kind": "vizinhos",
+    "strength": 45,
+    "notes": "Ajudou na torre."
+   },
+   {
+    "a": "matias",
+    "b": "helena",
+    "kind": "amigos",
+    "strength": 70,
+    "notes": "Trabalham juntos no caso."
+   }
+  ],
+  "items": [
+   {
+    "id": "copia_processo",
+    "name": "Cópia do processo 17/2006",
+    "owner": "matias",
+    "status": "na delegacia",
+    "description": "Guardada pelo Matias durante vinte anos."
+   }
+  ],
+  "state": {
+   "current_status": "O caso pode ser reaberto com provas. As provas estavam na torre e foram levadas pelo Homem do Chapéu."
+  },
+  "choice": {
+   "question": "Como o Teo deve encontrar o homem do chapéu?",
+   "options": [
+    "Esperar na torre",
+    "Voltar ao túnel",
+    "Pedir ajuda ao Pipo"
+   ]
+  }
+ },
+ "publish": {
+  "title": "O POLICIAL ME CONTOU QUEM MANDOU ENCERRAR O CASO! | Cartoon City Stories Ep.8",
+  "description": "O policial contou-me quem mandou encerrar o caso do meu pai… e o relógio da torre escondia uma gaveta secreta. Só que alguém chegou primeiro. Episódio 8 de Cartoon City Stories.",
+  "hashtags": [
+   "#cartooncitystories",
+   "#animação",
+   "#historias",
+   "#misterio",
+   "#storytime",
+   "#desenhoanimado",
+   "#serie",
+   "#fyp",
+   "#shorts"
+  ]
+ }
+}

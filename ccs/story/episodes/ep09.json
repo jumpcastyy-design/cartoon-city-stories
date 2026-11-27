@@ -1,0 +1,769 @@
+{
+ "number": 9,
+ "title": "O HOMEM DO CHAPÉU FALOU COMIGO PELA PRIMEIRA VEZ!",
+ "logline": "No túnel, o Homem do Chapéu entrega ao Teo as provas contra a Lúmen. Fogem da segurança da empresa até à estufa abandonada onde ele vive — e ele tira o chapéu.",
+ "target_duration": 100,
+ "beats": [
+  {
+   "location": "praca_central",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Vinte anos de silêncio. E o homem do chapéu finalmente ia ter que falar comigo.",
+    "delivery": "hook",
+    "emphasis": [
+     "falar"
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "transition": "cut",
+   "id": "b01"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "walk_in",
+     "from": "left",
+     "hold": "flashlight",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Segui a sombra dele de novo pro túnel debaixo da torre.",
+    "delivery": "suspense",
+    "emphasis": [
+     "túnel"
+    ]
+   },
+   "sfx": [
+    "footsteps",
+    "room_tone"
+   ],
+   "transition": "dip",
+   "id": "b02"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "slow_zoom",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "facing": "front"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Dessa vez, ele não fugiu. Ficou parado, me esperando.",
+    "delivery": "mystery",
+    "emphasis": [
+     "esperando"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b03"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "facing": "right",
+     "hold": "flashlight",
+     "expression": "angry"
+    },
+    {
+     "id": "chapeu",
+     "x": 0.7,
+     "facing": "left"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Eu disse: eu sei que foi você. A chave, o relógio, a casa.",
+    "delivery": "serious",
+    "emphasis": [
+     "você"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b04"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "action": "give",
+     "hold": "letter"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele levantou a mão devagar e me entregou uma caixa de metal.",
+    "delivery": "mystery",
+    "emphasis": [
+     "caixa"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b05"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "mystery",
+   "prop": "letter",
+   "narration": {
+    "speaker": "teo",
+    "text": "Dentro, relatórios do laboratório de águas da Lúmen. Assinados pelo meu pai.",
+    "delivery": "mystery",
+    "emphasis": [
+     "pai"
+    ]
+   },
+   "sfx": [
+    "paper"
+   ],
+   "transition": "flash",
+   "prop_text": "Relatório — Laboratório de Águas — Lúmen, 2006",
+   "id": "b06"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "A Lúmen enterrava lixo tóxico debaixo do Parque dos Ipês. E o meu pai descobriu.",
+    "delivery": "suspense",
+    "emphasis": [
+     "tóxico"
+    ]
+   },
+   "sfx": [
+    "sting"
+   ],
+   "transition": "cut",
+   "id": "b07"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "shake"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "expression": "scared",
+     "hold": "flashlight"
+    },
+    {
+     "id": "chapeu",
+     "x": 0.65,
+     "facing": "left"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Foi aí que lanternas acenderam no fim do túnel. Muitas.",
+    "delivery": "suspense",
+    "emphasis": [
+     "lanternas"
+    ]
+   },
+   "sfx": [
+    "footsteps",
+    "low_sting"
+   ],
+   "transition": "cut",
+   "id": "b08"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "medium",
+    "move": "zoom_punch",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "action": "point"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O homem do chapéu agarrou o meu braço e apontou pra uma passagem escondida.",
+    "delivery": "suspense",
+    "emphasis": [
+     "passagem"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b09"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "wide",
+    "move": "pan_left"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.45,
+     "action": "run_out",
+     "to": "left",
+     "delay": 0.1
+    },
+    {
+     "id": "teo",
+     "x": 0.65,
+     "action": "run_out",
+     "to": "left",
+     "delay": 0.3
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Corremos por um corredor que nem o Pipo conhecia.",
+    "delivery": "suspense",
+    "emphasis": [
+     "Pipo"
+    ]
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "transition": "whip",
+   "id": "b10"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.38,
+     "action": "walk_in",
+     "from": "left",
+     "facing": "right"
+    },
+    {
+     "id": "teo",
+     "x": 0.66,
+     "action": "walk_in",
+     "from": "left",
+     "facing": "left",
+     "expression": "tired"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Saímos dentro de uma estufa abandonada, atrás do parque.",
+    "delivery": "mystery",
+    "emphasis": [
+     "estufa"
+    ]
+   },
+   "sfx": [
+    "wind"
+   ],
+   "transition": "dip",
+   "id": "b11"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "pan_right",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "look_around",
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Era ali que ele vivia. Escondido, há vinte anos.",
+    "delivery": "mystery",
+    "emphasis": [
+     "vinte"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b12"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "prop": "photo",
+   "narration": {
+    "speaker": "teo",
+    "text": "Nas paredes, fotos minhas. Na escola, no orfanato, na formatura.",
+    "delivery": "suspense",
+    "emphasis": [
+     "fotos"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "prop_text": "Teo — 15 anos",
+   "id": "b13"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "sad"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Alguém tinha acompanhado a minha vida inteira. De longe.",
+    "delivery": "serious",
+    "emphasis": [
+     "longe"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b14"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "facing": "front"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "E então, pela primeira vez, ouvi a voz dele.",
+    "delivery": "mystery",
+    "emphasis": [
+     "voz"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b15"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "extreme_close",
+    "move": "slow_zoom",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "facing": "front"
+    }
+   ],
+   "narration": {
+    "speaker": "chapeu",
+    "text": "Você tem os olhos da sua mãe.",
+    "delivery": "dialog",
+    "emphasis": [
+     "mãe"
+    ]
+   },
+   "sfx": [
+    "heartbeat"
+   ],
+   "transition": "cut",
+   "speaker": "chapeu",
+   "id": "b16"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "extreme_close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "sad",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "A minha mãe. Ninguém nunca tinha falado da minha mãe.",
+    "delivery": "serious",
+    "emphasis": [
+     "mãe"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b17"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Perguntei: quem é você?",
+    "delivery": "serious",
+    "emphasis": [
+     "quem"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b18"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "facing": "front"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele ficou em silêncio por um longo tempo.",
+    "delivery": "mystery",
+    "emphasis": [
+     "silêncio"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b19"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "action": "think"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Depois levou a mão até o chapéu.",
+    "delivery": "suspense",
+    "emphasis": [
+     "chapéu"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b20"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "suspense",
+   "prop": "hat",
+   "narration": {
+    "speaker": "teo",
+    "text": "E tirou o chapéu.",
+    "delivery": "suspense",
+    "emphasis": [
+     "tirou"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "flash",
+   "id": "b21"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Eu conhecia aquele rosto. Eu via aquele rosto todo dia... no espelho.",
+    "delivery": "suspense",
+    "emphasis": [
+     "espelho"
+    ]
+   },
+   "sfx": [
+    "sting"
+   ],
+   "transition": "cut",
+   "id": "b22",
+   "end_hold": 2.4
+  }
+ ],
+ "music": [
+  {
+   "from": "b01",
+   "track": "tension"
+  },
+  {
+   "from": "b03",
+   "track": "mystery"
+  },
+  {
+   "from": "b07",
+   "track": "tension"
+  },
+  {
+   "from": "b11",
+   "track": "mystery"
+  },
+  {
+   "from": "b13",
+   "track": "sad"
+  },
+  {
+   "from": "b18",
+   "track": "tension"
+  },
+  {
+   "from": "b21",
+   "track": "mystery"
+  }
+ ],
+ "end_card": {
+  "text": "CONTINUA…",
+  "sub": "Quem é o homem do chapéu?"
+ },
+ "continuity": {
+  "summary": "No túnel debaixo da torre, o Homem do Chapéu esperou o Teo e entregou-lhe uma caixa com relatórios do laboratório de águas da Lúmen, assinados pelo pai do Teo: a Lúmen enterrava lixo tóxico debaixo do Parque dos Ipês. Seguranças com lanternas apareceram e os dois fugiram por uma passagem escondida até à estufa abandonada atrás do parque, onde o homem vive há vinte anos, com fotografias do Teo em todas as idades nas paredes. Pela primeira vez falou: 'Você tem os olhos da sua mãe.' Quando o Teo perguntou quem ele era, tirou o chapéu — e o Teo reconheceu o próprio rosto.",
+  "events": [
+   {
+    "description": "O Homem do Chapéu entregou ao Teo os relatórios assinados pelo pai: a Lúmen enterrava lixo tóxico sob o Parque dos Ipês.",
+    "characters": [
+     "chapeu",
+     "teo"
+    ],
+    "location": "tunel_relogio",
+    "importance": 3
+   },
+   {
+    "description": "Seguranças da Lúmen apareceram no túnel; o Teo e o homem fugiram para a estufa abandonada.",
+    "characters": [
+     "chapeu",
+     "teo"
+    ],
+    "location": "tunel_relogio",
+    "importance": 2
+   },
+   {
+    "description": "A estufa é o esconderijo do homem há vinte anos, com fotos do Teo em todas as idades.",
+    "characters": [
+     "chapeu",
+     "teo"
+    ],
+    "location": "estufa",
+    "importance": 3
+   },
+   {
+    "description": "O homem falou pela primeira vez ('Você tem os olhos da sua mãe') e tirou o chapéu: tem o rosto do Teo.",
+    "characters": [
+     "chapeu",
+     "teo"
+    ],
+    "location": "estufa",
+    "importance": 3
+   }
+  ],
+  "relationships": [
+   {
+    "a": "teo",
+    "b": "chapeu",
+    "kind": "família?",
+    "strength": 50,
+    "notes": "Protegeu-o a vida toda. Tem o rosto do Teo."
+   }
+  ],
+  "items": [
+   {
+    "id": "relatorios_lumen",
+    "name": "Relatórios do laboratório de águas (2006)",
+    "owner": "teo",
+    "status": "com o Teo",
+    "description": "Assinados pelo pai do Teo. Provam o lixo tóxico da Lúmen."
+   }
+  ],
+  "state": {
+   "current_status": "O Teo tem as provas contra a Lúmen e está na estufa diante do homem que tirou o chapéu."
+  },
+  "choice": {
+   "question": "Quem é o homem do chapéu?",
+   "options": [
+    "O pai do Teo",
+    "Um irmão do pai",
+    "Outra pessoa"
+   ]
+  }
+ },
+ "publish": {
+  "title": "O HOMEM DO CHAPÉU FALOU COMIGO PELA PRIMEIRA VEZ! | Cartoon City Stories Ep.9",
+  "description": "Vinte anos de silêncio… e o homem do chapéu finalmente falou comigo. Deu-me as provas contra a Lúmen, levou-me ao esconderijo dele e tirou o chapéu. Episódio 9 de Cartoon City Stories.",
+  "hashtags": [
+   "#cartooncitystories",
+   "#animação",
+   "#historias",
+   "#misterio",
+   "#storytime",
+   "#desenhoanimado",
+   "#serie",
+   "#fyp",
+   "#shorts"
+  ]
+ }
+}

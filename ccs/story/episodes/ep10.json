@@ -1,0 +1,850 @@
+{
+ "number": 10,
+ "title": "O HOMEM DO CHAPÉU ERA O MEU PAI!",
+ "logline": "Final da temporada: o Homem do Chapéu é Rui Vargas, o pai do Teo. As provas derrubam a Lúmen, a torre volta a dar horas e Valmira torna-se a casa do Teo — até uma mensagem de outro país.",
+ "target_duration": 100,
+ "beats": [
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "rui"
+   },
+   "cast": [
+    {
+     "id": "rui",
+     "x": 0.5,
+     "expression": "sad"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O homem do chapéu era o meu pai.",
+    "delivery": "hook",
+    "emphasis": [
+     "pai"
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "transition": "cut",
+   "id": "b01"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "medium",
+    "move": "slow_zoom",
+    "focus": "rui"
+   },
+   "cast": [
+    {
+     "id": "rui",
+     "x": 0.5,
+     "expression": "sad",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Rui Vargas. Mais velho, cansado... mas vivo.",
+    "delivery": "serious",
+    "emphasis": [
+     "vivo"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b02"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "warm",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.33,
+     "facing": "right",
+     "expression": "joy",
+     "tear": true
+    },
+    {
+     "id": "rui",
+     "x": 0.67,
+     "facing": "left",
+     "expression": "happy",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Eu não sabia se gritava, chorava ou abraçava. Fiz as três coisas.",
+    "delivery": "dialog",
+    "emphasis": [
+     "três"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b03"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "rui"
+   },
+   "cast": [
+    {
+     "id": "rui",
+     "x": 0.5,
+     "expression": "worried"
+    }
+   ],
+   "narration": {
+    "speaker": "rui",
+    "text": "Ele contou: naquela noite de chuva, homens da Lúmen vieram buscar os relatórios. E a gente.",
+    "delivery": "dialog",
+    "emphasis": [
+     "Lúmen"
+    ]
+   },
+   "sfx": [
+    "rain"
+   ],
+   "transition": "cut",
+   "speaker": "rui",
+   "id": "b04"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "rui"
+   },
+   "cast": [
+    {
+     "id": "rui",
+     "x": 0.5,
+     "action": "think",
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "rui",
+    "text": "Ele parou o relógio da torre às três da manhã, pra marcar a hora em que fugimos.",
+    "delivery": "dialog",
+    "emphasis": [
+     "três"
+    ]
+   },
+   "sfx": [
+    "clock_tick"
+   ],
+   "transition": "cut",
+   "speaker": "rui",
+   "id": "b05"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "rui"
+   },
+   "cast": [
+    {
+     "id": "rui",
+     "x": 0.5,
+     "expression": "sad"
+    }
+   ],
+   "narration": {
+    "speaker": "rui",
+    "text": "Sua mãe atravessou a fronteira com outro nome. Eu fiquei. Pra vigiar você.",
+    "delivery": "dialog",
+    "emphasis": [
+     "vigiar"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "rui",
+   "id": "b06"
+  },
+  {
+   "location": "estufa",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "E de repente, uma lembrança voltou. A primeira de antes dos sete anos.",
+    "delivery": "mystery",
+    "emphasis": [
+     "lembrança"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "flash",
+   "id": "b07"
+  },
+  {
+   "location": "estufa",
+   "time": "dawn",
+   "mood": "hope",
+   "prop": "clock",
+   "narration": {
+    "speaker": "teo",
+    "text": "O meu pai, me ensinando a ler as horas. Três horas, ele dizia. A hora do lanche.",
+    "delivery": "serious",
+    "emphasis": [
+     "lanche"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b08"
+  },
+  {
+   "location": "estufa",
+   "time": "dawn",
+   "mood": "warm",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "joy",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Vinte anos sem memória. E a primeira que volta é ele.",
+    "delivery": "serious",
+    "emphasis": [
+     "ele"
+    ]
+   },
+   "sfx": [],
+   "transition": "dip",
+   "id": "b09"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "hope",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.25,
+     "facing": "right",
+     "hold": "letter"
+    },
+    {
+     "id": "rui",
+     "x": 0.5,
+     "facing": "right"
+    },
+    {
+     "id": "matias",
+     "x": 0.76,
+     "facing": "left",
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Na manhã seguinte, levamos os relatórios ao Agente Matias.",
+    "delivery": "serious",
+    "emphasis": [
+     "relatórios"
+    ]
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "transition": "cut",
+   "id": "b10"
+  },
+  {
+   "location": "delegacia_int",
+   "time": "day",
+   "mood": "hope",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "matias"
+   },
+   "cast": [
+    {
+     "id": "matias",
+     "x": 0.5,
+     "action": "nod",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "matias",
+    "text": "Ele olhou as assinaturas e disse: agora eu tenho provas.",
+    "delivery": "dialog",
+    "emphasis": [
+     "provas"
+    ]
+   },
+   "sfx": [],
+   "transition": "whip",
+   "speaker": "matias",
+   "id": "b11"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "day",
+   "mood": "hope",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "nina"
+   },
+   "cast": [
+    {
+     "id": "nina",
+     "x": 0.5,
+     "hold": "phone",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "E a Nina, que sempre quis ser jornalista, escreveu a reportagem da vida dela.",
+    "delivery": "serious",
+    "emphasis": [
+     "jornalista"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b12"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "day",
+   "mood": "hope",
+   "prop": "newspaper",
+   "narration": {
+    "speaker": "teo",
+    "text": "A manchete saiu no dia seguinte, na primeira página.",
+    "delivery": "serious",
+    "emphasis": [
+     "manchete"
+    ]
+   },
+   "sfx": [
+    "paper"
+   ],
+   "transition": "flash",
+   "prop_text": "LÚMEN ENTERROU LIXO TÓXICO SOB O PARQUE",
+   "id": "b13"
+  },
+  {
+   "location": "lumen",
+   "time": "day",
+   "mood": "hope",
+   "camera": {
+    "type": "wide",
+    "move": "tilt_up"
+   },
+   "cast": [
+    {
+     "id": "matias",
+     "x": 0.5,
+     "action": "hands_hips",
+     "expression": "smug"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O diretor da Lúmen foi preso. E o caso Vargas foi reaberto, vinte anos depois.",
+    "delivery": "serious",
+    "emphasis": [
+     "preso"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b14"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "happy",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "bruno",
+     "x": 0.3,
+     "action": "nod",
+     "expression": "happy"
+    },
+    {
+     "id": "pipo",
+     "x": 0.7,
+     "action": "jump",
+     "expression": "joy"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Naquela tarde, o Bruno consertou o relógio da torre.",
+    "delivery": "funny",
+    "emphasis": [
+     "relógio"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b15"
+  },
+  {
+   "location": "praca_central",
+   "time": "day",
+   "mood": "hope",
+   "prop": "clock",
+   "narration": {
+    "speaker": "teo",
+    "text": "Pela primeira vez em vinte anos, Valmira voltou a ouvir as horas.",
+    "delivery": "serious",
+    "emphasis": [
+     "horas"
+    ]
+   },
+   "sfx": [
+    "ding"
+   ],
+   "transition": "dip",
+   "id": "b16"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "warm",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "celeste",
+     "x": 0.14,
+     "hold": "cake",
+     "expression": "joy"
+    },
+    {
+     "id": "ernesto",
+     "x": 0.32,
+     "expression": "happy"
+    },
+    {
+     "id": "rui",
+     "x": 0.5,
+     "expression": "happy"
+    },
+    {
+     "id": "teo",
+     "x": 0.68,
+     "expression": "joy"
+    },
+    {
+     "id": "nina",
+     "x": 0.86,
+     "action": "laugh"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Na Rua das Glicínias, a Dona Celeste fez o maior bolo da história da cidade.",
+    "delivery": "funny",
+    "emphasis": [
+     "bolo"
+    ]
+   },
+   "sfx": [
+    "laugh_kid"
+   ],
+   "transition": "cut",
+   "id": "b17"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "warm",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "expression": "sad",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Até o seu Ernesto apareceu. E pediu desculpas.",
+    "delivery": "serious",
+    "emphasis": [
+     "desculpas"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b18"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "hope",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "happy"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Cheguei a uma cidade onde ninguém me conhecia.",
+    "delivery": "serious",
+    "emphasis": [
+     "ninguém"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b19"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "warm",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.33,
+     "facing": "right",
+     "expression": "joy"
+    },
+    {
+     "id": "rui",
+     "x": 0.67,
+     "facing": "left",
+     "expression": "happy"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Agora, ela é a minha casa.",
+    "delivery": "serious",
+    "emphasis": [
+     "casa"
+    ]
+   },
+   "sfx": [
+    "ding"
+   ],
+   "transition": "dip",
+   "id": "b20"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "mystery",
+   "prop": "phone",
+   "narration": {
+    "speaker": "teo",
+    "text": "Naquela noite, o meu celular vibrou. Um número de outro país.",
+    "delivery": "suspense",
+    "emphasis": [
+     "país"
+    ]
+   },
+   "sfx": [
+    "phone_buzz"
+   ],
+   "transition": "cut",
+   "prop_text": "Filho?",
+   "id": "b21"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "surprised",
+     "expression_to": "joy",
+     "at": 0.6,
+     "hold": "phone"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Uma única palavra: filho?",
+    "delivery": "suspense",
+    "emphasis": [
+     "filho"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "cut",
+   "id": "b22",
+   "end_hold": 2.4
+  }
+ ],
+ "music": [
+  {
+   "from": "b01",
+   "track": "mystery"
+  },
+  {
+   "from": "b03",
+   "track": "warm"
+  },
+  {
+   "from": "b04",
+   "track": "sad"
+  },
+  {
+   "from": "b07",
+   "track": "mystery"
+  },
+  {
+   "from": "b08",
+   "track": "hope"
+  },
+  {
+   "from": "b10",
+   "track": "tension"
+  },
+  {
+   "from": "b12",
+   "track": "hope"
+  },
+  {
+   "from": "b15",
+   "track": "funny"
+  },
+  {
+   "from": "b16",
+   "track": "hope"
+  },
+  {
+   "from": "b17",
+   "track": "warm"
+  },
+  {
+   "from": "b21",
+   "track": "mystery"
+  }
+ ],
+ "end_card": {
+  "text": "FIM.",
+  "sub": "Temporada 2 em breve"
+ },
+ "continuity": {
+  "summary": "O Homem do Chapéu era Rui Vargas, o pai do Teo, vivo. Contou que na noite de chuva de 2006 homens da Lúmen vieram buscar os relatórios e a família; parou o relógio da torre às três da manhã, a hora da fuga; a mãe do Teo atravessou a fronteira com outro nome e ele ficou escondido para vigiar o filho. O Teo recuperou a primeira memória de antes dos sete anos: o pai a ensiná-lo a ler as horas ('três horas, a hora do lanche'). Os relatórios chegaram ao Matias, a Nina publicou a reportagem, o diretor da Lúmen foi preso e o caso foi reaberto. O Bruno consertou o relógio da torre e a rua inteira festejou; o Ernesto pediu desculpa. Nessa noite, o Teo recebeu uma mensagem de um número de outro país: 'Filho?'",
+  "events": [
+   {
+    "description": "O Homem do Chapéu é Rui Vargas, o pai do Teo, vivo e escondido na estufa há vinte anos.",
+    "characters": [
+     "rui",
+     "chapeu",
+     "teo"
+    ],
+    "location": "estufa",
+    "importance": 3
+   },
+   {
+    "description": "O pai parou o relógio da torre às 3h da manhã na noite da fuga; a mãe do Teo vive noutro país com outro nome.",
+    "characters": [
+     "rui",
+     "teo"
+    ],
+    "location": "estufa",
+    "importance": 3
+   },
+   {
+    "description": "O Teo recuperou a primeira memória de antes dos sete anos: o pai a ensiná-lo a ler as horas.",
+    "characters": [
+     "teo",
+     "rui"
+    ],
+    "location": "estufa",
+    "importance": 3
+   },
+   {
+    "description": "Com os relatórios e a reportagem da Nina, o diretor da Lúmen foi preso e o caso Vargas reaberto.",
+    "characters": [
+     "matias",
+     "nina",
+     "teo",
+     "rui"
+    ],
+    "location": "lumen",
+    "importance": 3
+   },
+   {
+    "description": "O Bruno consertou o relógio da torre; a rua festejou e o Ernesto pediu desculpa.",
+    "characters": [
+     "bruno",
+     "celeste",
+     "ernesto",
+     "teo",
+     "rui",
+     "nina"
+    ],
+    "location": "rua_glicinias",
+    "importance": 2
+   },
+   {
+    "description": "O Teo recebeu uma mensagem de um número de outro país: 'Filho?'.",
+    "characters": [
+     "teo"
+    ],
+    "location": "casa17_int",
+    "importance": 3
+   }
+  ],
+  "relationships": [
+   {
+    "a": "teo",
+    "b": "rui",
+    "kind": "pai e filho",
+    "strength": 95,
+    "notes": "Reencontraram-se depois de vinte anos."
+   },
+   {
+    "a": "teo",
+    "b": "nina",
+    "kind": "melhores amigos",
+    "strength": 80,
+    "notes": "Publicou a reportagem que fez justiça."
+   },
+   {
+    "a": "teo",
+    "b": "ernesto",
+    "kind": "vizinhos",
+    "strength": 50,
+    "notes": "Pediu desculpa."
+   },
+   {
+    "a": "teo",
+    "b": "celeste",
+    "kind": "família da rua",
+    "strength": 85,
+    "notes": "Fez o maior bolo da cidade."
+   }
+  ],
+  "items": [
+   {
+    "id": "relogio_bolso",
+    "name": "Relógio de bolso do pai",
+    "owner": "teo",
+    "status": "com o Teo",
+    "description": "Voltou a funcionar. Marca as horas certas."
+   }
+  ],
+  "state": {
+   "current_status": "Fim da 1.ª temporada: o Teo reencontrou o pai, a Lúmen caiu e Valmira é a casa dele. A mãe pode estar viva noutro país.",
+   "teo_home": "Rua das Glicínias, 17 (com o pai)"
+  },
+  "choice": {
+   "question": "Na 2.ª temporada, o Teo deve…",
+   "options": [
+    "Procurar a mãe",
+    "Ficar em Valmira com o pai",
+    "Descobrir quem mais trabalhava com a Lúmen"
+   ]
+  }
+ },
+ "publish": {
+  "title": "O HOMEM DO CHAPÉU ERA O MEU PAI! | Cartoon City Stories Ep.10",
+  "description": "O homem do chapéu era o meu pai. Vinte anos escondido para me proteger — e as provas que ele guardou derrubaram a empresa mais poderosa da cidade. Final da 1.ª temporada de Cartoon City Stories.",
+  "hashtags": [
+   "#cartooncitystories",
+   "#animação",
+   "#historias",
+   "#misterio",
+   "#storytime",
+   "#desenhoanimado",
+   "#serie",
+   "#fyp",
+   "#shorts"
+  ]
+ }
+}

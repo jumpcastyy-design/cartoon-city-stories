@@ -1,0 +1,812 @@
+{
+ "number": 7,
+ "title": "A JORNALISTA DO CAFÉ DESCOBRIU O SEGREDO DA LÚMEN!",
+ "logline": "O caderno da Nina liga os nomes do túnel aos funcionários da Lúmen. O Pipo leva-os pelo túnel até uma porta da Lúmen que abre com o relógio. Ao voltarem, a casa 17 foi assaltada.",
+ "target_duration": 100,
+ "beats": [
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "funny",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "smug",
+     "hold": "cup"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Pra entrar na Lúmen, eu precisava de um plano. A Nina tinha três.",
+    "delivery": "hook",
+    "emphasis": [
+     "três"
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "transition": "cut",
+   "id": "b01"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "funny",
+   "camera": {
+    "type": "two_shot",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "facing": "right",
+     "expression": "worried"
+    },
+    {
+     "id": "nina",
+     "x": 0.7,
+     "facing": "left",
+     "action": "laugh",
+     "hold": "cup"
+    }
+   ],
+   "narration": {
+    "speaker": "nina",
+    "text": "O primeiro era fingir que a gente ia entregar café. O segundo envolvia uma peruca.",
+    "delivery": "funny",
+    "emphasis": [
+     "peruca"
+    ]
+   },
+   "sfx": [
+    "pop"
+   ],
+   "transition": "cut",
+   "speaker": "nina",
+   "id": "b02"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "funny",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "sigh",
+     "expression": "tired"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O terceiro, felizmente, era só abrir o caderno dela.",
+    "delivery": "funny",
+    "emphasis": [
+     "caderno"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b03"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "mystery",
+   "prop": "note",
+   "narration": {
+    "speaker": "teo",
+    "text": "Ela anotava todos os mistérios da cidade. E um deles tinha a data de dois mil e seis.",
+    "delivery": "mystery",
+    "emphasis": [
+     "mistérios"
+    ]
+   },
+   "sfx": [
+    "paper"
+   ],
+   "transition": "flash",
+   "prop_text": "2006 — 14 funcionários da Lúmen sumiram",
+   "id": "b04"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "tense",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "nina"
+   },
+   "cast": [
+    {
+     "id": "nina",
+     "x": 0.5,
+     "action": "think",
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "nina",
+    "text": "Catorze funcionários da Lúmen deixaram Valmira na mesma semana. Sem se despedir.",
+    "delivery": "dialog",
+    "emphasis": [
+     "Catorze"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "nina",
+   "id": "b05"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Os nomes do túnel. Eram eles.",
+    "delivery": "suspense",
+    "emphasis": [
+     "eles"
+    ]
+   },
+   "sfx": [
+    "sting"
+   ],
+   "transition": "cut",
+   "id": "b06"
+  },
+  {
+   "location": "cafe_lua",
+   "time": "dawn",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "nina"
+   },
+   "cast": [
+    {
+     "id": "nina",
+     "x": 0.5,
+     "action": "look_around",
+     "expression": "worried"
+    }
+   ],
+   "narration": {
+    "speaker": "nina",
+    "text": "E todos trabalhavam no mesmo setor do seu pai: o laboratório de águas.",
+    "delivery": "dialog",
+    "emphasis": [
+     "águas"
+    ]
+   },
+   "sfx": [],
+   "transition": "whip",
+   "speaker": "nina",
+   "id": "b07"
+  },
+  {
+   "location": "escola",
+   "time": "day",
+   "mood": "funny",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "facing": "right"
+    },
+    {
+     "id": "pipo",
+     "x": 0.7,
+     "action": "run_in",
+     "from": "right",
+     "facing": "left",
+     "expression": "joy"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Quem sabia o caminho até a Lúmen era o garoto mais curioso da cidade.",
+    "delivery": "funny",
+    "emphasis": [
+     "curioso"
+    ]
+   },
+   "sfx": [
+    "laugh_kid"
+   ],
+   "transition": "cut",
+   "id": "b08"
+  },
+  {
+   "location": "escola",
+   "time": "day",
+   "mood": "funny",
+   "camera": {
+    "type": "medium",
+    "move": "zoom_punch",
+    "focus": "pipo"
+   },
+   "cast": [
+    {
+     "id": "pipo",
+     "x": 0.5,
+     "action": "jump",
+     "expression": "joy"
+    }
+   ],
+   "narration": {
+    "speaker": "pipo",
+    "text": "O Pipo jurou: o túnel da torre vai até o porão da Lúmen!",
+    "delivery": "dialog",
+    "emphasis": [
+     "porão"
+    ]
+   },
+   "sfx": [
+    "boing"
+   ],
+   "transition": "cut",
+   "speaker": "pipo",
+   "id": "b09"
+  },
+  {
+   "location": "escola",
+   "time": "day",
+   "mood": "funny",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "pipo"
+   },
+   "cast": [
+    {
+     "id": "pipo",
+     "x": 0.5,
+     "action": "hands_hips",
+     "expression": "smug"
+    }
+   ],
+   "narration": {
+    "speaker": "pipo",
+    "text": "Ele disse que já tinha ido até lá. Duas vezes. Uma delas sem chorar.",
+    "delivery": "funny",
+    "emphasis": [
+     "chorar"
+    ]
+   },
+   "sfx": [],
+   "transition": "dip",
+   "speaker": "pipo",
+   "id": "b10"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "hold": "flashlight",
+     "expression": "determined"
+    },
+    {
+     "id": "nina",
+     "x": 0.52,
+     "expression": "worried"
+    },
+    {
+     "id": "pipo",
+     "x": 0.74,
+     "action": "shiver",
+     "expression": "scared"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Naquela noite, nós três entramos no túnel.",
+    "delivery": "suspense",
+    "emphasis": [
+     "três"
+    ]
+   },
+   "sfx": [
+    "footsteps",
+    "room_tone"
+   ],
+   "transition": "cut",
+   "id": "b11"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "pipo"
+   },
+   "cast": [
+    {
+     "id": "pipo",
+     "x": 0.5,
+     "action": "point",
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "No fim do túnel, tinha uma porta de metal com o símbolo da Lúmen.",
+    "delivery": "mystery",
+    "emphasis": [
+     "Lúmen"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b12"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "funny",
+   "prop": "door",
+   "narration": {
+    "speaker": "teo",
+    "text": "Trancada. Claro.",
+    "delivery": "funny",
+    "emphasis": [
+     "Claro"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b13"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "think",
+     "hold": "flashlight",
+     "expression": "thinking"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Mas a fechadura tinha uma forma estranha. Redonda. Do tamanho de um relógio.",
+    "delivery": "mystery",
+    "emphasis": [
+     "relógio"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b14"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "prop": "clock",
+   "narration": {
+    "speaker": "teo",
+    "text": "O relógio do meu pai encaixou perfeitamente.",
+    "delivery": "suspense",
+    "emphasis": [
+     "perfeitamente"
+    ]
+   },
+   "sfx": [
+    "unlock"
+   ],
+   "transition": "flash",
+   "id": "b15"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "shake"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "expression": "shocked"
+    },
+    {
+     "id": "nina",
+     "x": 0.52,
+     "expression": "scared"
+    },
+    {
+     "id": "pipo",
+     "x": 0.74,
+     "action": "jump",
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "E aí, de algum lugar acima da gente, um alarme começou a tocar.",
+    "delivery": "suspense",
+    "emphasis": [
+     "alarme"
+    ]
+   },
+   "sfx": [
+    "phone_buzz",
+    "sting"
+   ],
+   "transition": "cut",
+   "id": "b16"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "nina"
+   },
+   "cast": [
+    {
+     "id": "nina",
+     "x": 0.5,
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "narration": {
+    "speaker": "nina",
+    "text": "A Nina gritou: corre!",
+    "delivery": "dialog",
+    "emphasis": [
+     "corre"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "nina",
+   "id": "b17"
+  },
+  {
+   "location": "tunel_relogio",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "wide",
+    "move": "pan_left"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.45,
+     "action": "run_out",
+     "to": "left",
+     "delay": 0.1
+    },
+    {
+     "id": "nina",
+     "x": 0.6,
+     "action": "run_out",
+     "to": "left",
+     "delay": 0.3
+    },
+    {
+     "id": "pipo",
+     "x": 0.75,
+     "action": "run_out",
+     "to": "left",
+     "delay": 0.5
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "A gente correu pela escuridão, sem olhar pra trás.",
+    "delivery": "suspense",
+    "emphasis": [
+     "correu"
+    ]
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "transition": "whip",
+   "id": "b18"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "hope",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.3,
+     "action": "sigh",
+     "expression": "tired"
+    },
+    {
+     "id": "nina",
+     "x": 0.52,
+     "expression": "tired"
+    },
+    {
+     "id": "pipo",
+     "x": 0.74,
+     "action": "laugh"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Só paramos na Rua das Glicínias. Sem fôlego. Mas inteiros.",
+    "delivery": "serious",
+    "emphasis": [
+     "inteiros"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b19"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "suspense",
+   "prop": "door",
+   "narration": {
+    "speaker": "teo",
+    "text": "Até eu ver a porta da minha casa. Aberta.",
+    "delivery": "suspense",
+    "emphasis": [
+     "Aberta"
+    ]
+   },
+   "sfx": [
+    "door_creak",
+    "sting"
+   ],
+   "transition": "dip",
+   "id": "b20"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "slow_zoom"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "look_around",
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Lá dentro, tudo revirado. E a fotografia de dois mil e seis tinha sumido.",
+    "delivery": "suspense",
+    "emphasis": [
+     "sumido"
+    ]
+   },
+   "sfx": [
+    "low_sting"
+   ],
+   "transition": "cut",
+   "id": "b21"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Alguém da Lúmen já sabia exatamente quem eu era.",
+    "delivery": "serious",
+    "emphasis": [
+     "Lúmen"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "cut",
+   "id": "b22",
+   "end_hold": 2.4
+  }
+ ],
+ "music": [
+  {
+   "from": "b01",
+   "track": "funny"
+  },
+  {
+   "from": "b04",
+   "track": "mystery"
+  },
+  {
+   "from": "b06",
+   "track": "tension"
+  },
+  {
+   "from": "b08",
+   "track": "funny"
+  },
+  {
+   "from": "b11",
+   "track": "mystery"
+  },
+  {
+   "from": "b16",
+   "track": "tension"
+  },
+  {
+   "from": "b19",
+   "track": "hope"
+  },
+  {
+   "from": "b20",
+   "track": "tension"
+  },
+  {
+   "from": "b22",
+   "track": "mystery"
+  }
+ ],
+ "end_card": {
+  "text": "CONTINUA…",
+  "sub": "Quem levou a fotografia?"
+ },
+ "continuity": {
+  "summary": "O caderno da Nina mostrou que em 2006 catorze funcionários do laboratório de águas da Lúmen — o setor do pai do Teo — deixaram Valmira na mesma semana: são os nomes riscados no túnel. O Pipo garantiu que o túnel da torre vai até ao porão da Lúmen e os três foram lá de noite. No fim do túnel havia uma porta de metal da Lúmen com uma fechadura redonda; o relógio do pai encaixou, mas disparou um alarme e eles fugiram. Ao chegar a casa, o Teo encontrou a porta aberta, tudo revirado e a fotografia de 2006 roubada.",
+  "events": [
+   {
+    "description": "Em 2006, catorze funcionários do laboratório de águas da Lúmen deixaram Valmira na mesma semana; são os nomes do túnel.",
+    "characters": [
+     "nina",
+     "teo"
+    ],
+    "location": "cafe_lua",
+    "importance": 3
+   },
+   {
+    "description": "O túnel da torre liga a uma porta de metal da Lúmen; o relógio do pai encaixa na fechadura, mas disparou um alarme.",
+    "characters": [
+     "teo",
+     "nina",
+     "pipo"
+    ],
+    "location": "tunel_relogio",
+    "importance": 3
+   },
+   {
+    "description": "A casa 17 foi assaltada e a fotografia de 2006 foi roubada.",
+    "characters": [
+     "teo"
+    ],
+    "location": "casa17_int",
+    "importance": 3
+   }
+  ],
+  "relationships": [
+   {
+    "a": "teo",
+    "b": "pipo",
+    "kind": "amigos",
+    "strength": 45,
+    "notes": "Guiou-os pelo túnel."
+   },
+   {
+    "a": "teo",
+    "b": "nina",
+    "kind": "amigos",
+    "strength": 68,
+    "notes": "Investiga com ele."
+   }
+  ],
+  "items": [
+   {
+    "id": "foto_2006",
+    "name": "Fotografia de 2006",
+    "owner": null,
+    "status": "roubada",
+    "description": "Roubada da casa 17 depois do alarme na Lúmen."
+   }
+  ],
+  "state": {
+   "current_status": "A Lúmen sabe que o Teo anda a investigar. A fotografia de 2006 foi roubada da casa 17."
+  },
+  "choice": {
+   "question": "O que o Teo deve fazer agora?",
+   "options": [
+    "Ir à polícia",
+    "Esconder o relógio",
+    "Voltar ao túnel"
+   ]
+  }
+ },
+ "publish": {
+  "title": "A JORNALISTA DO CAFÉ DESCOBRIU O SEGREDO DA LÚMEN! | Cartoon City Stories Ep.7",
+  "description": "O caderno da barista ligou os nomes do túnel à Lúmen… e o relógio do meu pai abriu uma porta secreta. Mas quando voltei a casa, alguém tinha levado a única foto que eu tinha. Episódio 7 de Cartoon City Stories.",
+  "hashtags": [
+   "#cartooncitystories",
+   "#animação",
+   "#historias",
+   "#misterio",
+   "#storytime",
+   "#desenhoanimado",
+   "#serie",
+   "#fyp",
+   "#shorts"
+  ]
+ }
+}

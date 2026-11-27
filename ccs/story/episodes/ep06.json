@@ -1,0 +1,777 @@
+{
+ "number": 6,
+ "title": "O HOMEM DO CHAPÉU FUGIU… E DEIXOU CAIR ISTO!",
+ "logline": "Teo persegue o Homem do Chapéu, encontra uma segunda chave com um crachá da Lúmen e o Ernesto confessa que foi pago para fechar a casa 17.",
+ "target_duration": 100,
+ "beats": [
+  {
+   "location": "parque_ipes",
+   "time": "sunset",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Dessa vez, eu não deixei o homem do chapéu sumir. Eu corri.",
+    "delivery": "hook",
+    "emphasis": [
+     "corri"
+    ]
+   },
+   "sfx": [
+    "impact"
+   ],
+   "transition": "cut",
+   "id": "b01"
+  },
+  {
+   "location": "parque_ipes",
+   "time": "sunset",
+   "mood": "tense",
+   "camera": {
+    "type": "wide",
+    "move": "pan_right"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.62,
+     "action": "run_out",
+     "to": "right",
+     "delay": 0.2
+    },
+    {
+     "id": "teo",
+     "x": 0.3,
+     "action": "run_in",
+     "from": "left",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele atravessou o parque como quem conhece cada pedra do caminho.",
+    "delivery": "suspense",
+    "emphasis": [
+     "pedra"
+    ]
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "transition": "cut",
+   "id": "b02"
+  },
+  {
+   "location": "avenida_principal",
+   "time": "sunset",
+   "mood": "tense",
+   "camera": {
+    "type": "wide",
+    "move": "pan_left"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "run_in",
+     "from": "right",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Avenida Principal. Rua das Glicínias. Ele sempre um passo na minha frente.",
+    "delivery": "suspense",
+    "emphasis": [
+     "passo"
+    ]
+   },
+   "sfx": [
+    "footsteps",
+    "city"
+   ],
+   "transition": "whip",
+   "id": "b03"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "mystery",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "chapeu"
+   },
+   "cast": [
+    {
+     "id": "chapeu",
+     "x": 0.5,
+     "action": "walk_out",
+     "to": "right",
+     "delay": 0.6
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Até que, na esquina da minha própria rua... ele simplesmente não estava mais lá.",
+    "delivery": "mystery",
+    "emphasis": [
+     "esquina"
+    ]
+   },
+   "sfx": [
+    "wind"
+   ],
+   "transition": "cut",
+   "id": "b04"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "suspense",
+   "prop": "key",
+   "narration": {
+    "speaker": "teo",
+    "text": "No chão, ele tinha deixado cair uma chave. Igual à minha.",
+    "delivery": "suspense",
+    "emphasis": [
+     "Igual"
+    ]
+   },
+   "sfx": [
+    "keys"
+   ],
+   "transition": "flash",
+   "id": "b05"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "suspense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "shocked"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Então foi ele quem entrou na casa dezessete antes de mim.",
+    "delivery": "suspense",
+    "emphasis": [
+     "ele"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b06"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "mystery",
+   "prop": "note",
+   "narration": {
+    "speaker": "teo",
+    "text": "Presa na chave, um crachá antigo da Lúmen. Com um nome quase apagado.",
+    "delivery": "mystery",
+    "emphasis": [
+     "Lúmen"
+    ]
+   },
+   "sfx": [
+    "paper"
+   ],
+   "transition": "cut",
+   "prop_text": "LÚMEN — Eng. R. Vargas",
+   "id": "b07"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "sunset",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "R. Vargas.",
+    "delivery": "suspense",
+    "emphasis": [
+     "Vargas"
+    ]
+   },
+   "sfx": [
+    "heartbeat"
+   ],
+   "transition": "dip",
+   "id": "b08"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "push_in"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.42,
+     "action": "look_around",
+     "hold": "flashlight",
+     "expression": "worried"
+    },
+    {
+     "id": "teo",
+     "x": 0.78,
+     "action": "walk_in",
+     "from": "right",
+     "facing": "left"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Quando cheguei em casa, alguém estava mexendo na minha porta.",
+    "delivery": "suspense",
+    "emphasis": [
+     "porta"
+    ]
+   },
+   "sfx": [
+    "door_creak"
+   ],
+   "transition": "cut",
+   "id": "b09"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "funny",
+   "camera": {
+    "type": "two_shot",
+    "move": "zoom_punch"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.32,
+     "facing": "right",
+     "expression": "shocked",
+     "sweat": true,
+     "hold": "flashlight"
+    },
+    {
+     "id": "teo",
+     "x": 0.68,
+     "facing": "left",
+     "action": "cross_arms",
+     "expression": "suspicious"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Era o seu Ernesto. Com uma lanterna e cara de quem foi pego no flagra.",
+    "delivery": "funny",
+    "emphasis": [
+     "flagra"
+    ]
+   },
+   "sfx": [
+    "pop"
+   ],
+   "transition": "cut",
+   "id": "b10"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "funny",
+   "camera": {
+    "type": "medium",
+    "move": "push_in",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "action": "shake_head",
+     "expression": "worried",
+     "sweat": true
+    }
+   ],
+   "narration": {
+    "speaker": "ernesto",
+    "text": "Ele gaguejou: eu só vim ver se estava tudo bem.",
+    "delivery": "dialog",
+    "emphasis": [
+     "bem"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "ernesto",
+   "id": "b11"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "action": "give",
+     "hold": "key",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Mostrei a chave. E o crachá. E esperei.",
+    "delivery": "serious",
+    "emphasis": [
+     "esperei"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b12"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "medium",
+    "move": "slow_zoom",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "action": "sigh",
+     "expression": "sad"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Ele sentou no degrau e, pela primeira vez, falou a verdade.",
+    "delivery": "serious",
+    "emphasis": [
+     "verdade"
+    ]
+   },
+   "sfx": [],
+   "transition": "dip",
+   "id": "b13"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "expression": "worried"
+    }
+   ],
+   "narration": {
+    "speaker": "ernesto",
+    "text": "Em dois mil e seis, homens da Lúmen me pagaram pra trancar esta casa. E esquecer quem morava aqui.",
+    "delivery": "dialog",
+    "emphasis": [
+     "Lúmen"
+    ]
+   },
+   "sfx": [
+    "low_sting"
+   ],
+   "transition": "cut",
+   "speaker": "ernesto",
+   "id": "b14"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "slow_zoom",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "expression": "scared",
+     "sweat": true
+    }
+   ],
+   "narration": {
+    "speaker": "ernesto",
+    "text": "E pra dizer a todo mundo que eu tinha jogado a chave fora.",
+    "delivery": "dialog",
+    "emphasis": [
+     "chave"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "ernesto",
+   "id": "b15"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "tense",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "angry"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Vinte anos de silêncio. Comprados com dinheiro.",
+    "delivery": "serious",
+    "emphasis": [
+     "dinheiro"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b16"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "sad",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "ernesto"
+   },
+   "cast": [
+    {
+     "id": "ernesto",
+     "x": 0.5,
+     "expression": "sad",
+     "tear": true
+    }
+   ],
+   "narration": {
+    "speaker": "ernesto",
+    "text": "Ele disse: eu me arrependo todo dia, menino. O seu pai era um homem bom.",
+    "delivery": "dialog",
+    "emphasis": [
+     "pai"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "speaker": "ernesto",
+   "id": "b17"
+  },
+  {
+   "location": "rua_glicinias",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "extreme_close",
+    "move": "zoom_punch",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "surprised"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Era. Ele disse era.",
+    "delivery": "suspense",
+    "emphasis": [
+     "era"
+    ]
+   },
+   "sfx": [
+    "sting"
+   ],
+   "transition": "cut",
+   "id": "b18"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "mystery",
+   "prop": "photo",
+   "narration": {
+    "speaker": "teo",
+    "text": "Olhei de novo a foto. O homem ao meu lado usava um crachá. Da Lúmen.",
+    "delivery": "mystery",
+    "emphasis": [
+     "crachá"
+    ]
+   },
+   "sfx": [],
+   "transition": "flash",
+   "prop_text": "Valmira, 2006",
+   "id": "b19"
+  },
+  {
+   "location": "casa17_int",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "push_in",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "O meu pai trabalhava na empresa mais poderosa da cidade.",
+    "delivery": "serious",
+    "emphasis": [
+     "poderosa"
+    ]
+   },
+   "sfx": [],
+   "transition": "cut",
+   "id": "b20"
+  },
+  {
+   "location": "lumen",
+   "time": "night",
+   "mood": "suspense",
+   "camera": {
+    "type": "wide",
+    "move": "tilt_up"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "facing": "front",
+     "expression": "determined"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "E alguma coisa me dizia que a resposta estava lá dentro.",
+    "delivery": "suspense",
+    "emphasis": [
+     "dentro"
+    ]
+   },
+   "sfx": [
+    "wind"
+   ],
+   "transition": "dip",
+   "id": "b21"
+  },
+  {
+   "location": "lumen",
+   "time": "night",
+   "mood": "mystery",
+   "camera": {
+    "type": "close",
+    "move": "slow_zoom",
+    "focus": "teo"
+   },
+   "cast": [
+    {
+     "id": "teo",
+     "x": 0.5,
+     "expression": "smug"
+    }
+   ],
+   "narration": {
+    "speaker": "teo",
+    "text": "Só faltava descobrir como entrar.",
+    "delivery": "serious",
+    "emphasis": [
+     "entrar"
+    ]
+   },
+   "sfx": [
+    "riser"
+   ],
+   "transition": "cut",
+   "id": "b22",
+   "end_hold": 2.4
+  }
+ ],
+ "music": [
+  {
+   "from": "b01",
+   "track": "tension"
+  },
+  {
+   "from": "b05",
+   "track": "mystery"
+  },
+  {
+   "from": "b09",
+   "track": "tension"
+  },
+  {
+   "from": "b10",
+   "track": "funny"
+  },
+  {
+   "from": "b13",
+   "track": "sad"
+  },
+  {
+   "from": "b14",
+   "track": "tension"
+  },
+  {
+   "from": "b17",
+   "track": "sad"
+  },
+  {
+   "from": "b19",
+   "track": "mystery"
+  },
+  {
+   "from": "b21",
+   "track": "tension"
+  }
+ ],
+ "end_card": {
+  "text": "CONTINUA…",
+  "sub": "Como o Teo vai entrar na Lúmen?"
+ },
+ "continuity": {
+  "summary": "Teo perseguiu o Homem do Chapéu pela cidade até à Rua das Glicínias, onde o homem desapareceu e deixou cair uma chave igual à do Teo, presa a um crachá antigo da Lúmen com o nome 'Eng. R. Vargas'. À noite, Teo apanhou o Ernesto a mexer na porta da casa 17. O Ernesto confessou que em 2006 homens da Lúmen lhe pagaram para trancar a casa, esquecer a família e dizer que tinha deitado a chave fora; disse que o pai do Teo 'era' um homem bom. Na fotografia de 2006, o pai usa um crachá da Lúmen.",
+  "events": [
+   {
+    "description": "O Homem do Chapéu deixou cair uma segunda chave da casa 17, com um crachá da Lúmen: 'Eng. R. Vargas'.",
+    "characters": [
+     "chapeu",
+     "teo"
+    ],
+    "location": "rua_glicinias",
+    "importance": 3
+   },
+   {
+    "description": "O Ernesto confessou que em 2006 a Lúmen lhe pagou para trancar a casa 17 e mentir sobre a chave.",
+    "characters": [
+     "ernesto",
+     "teo"
+    ],
+    "location": "rua_glicinias",
+    "importance": 3
+   },
+   {
+    "description": "O pai do Teo (R. Vargas) era engenheiro da Lúmen.",
+    "characters": [
+     "teo"
+    ],
+    "location": "casa17_int",
+    "importance": 3
+   }
+  ],
+  "relationships": [
+   {
+    "a": "teo",
+    "b": "ernesto",
+    "kind": "senhorio arrependido",
+    "strength": 35,
+    "notes": "Confessou que foi pago pela Lúmen."
+   }
+  ],
+  "items": [
+   {
+    "id": "segunda_chave",
+    "name": "Segunda chave da casa 17 + crachá da Lúmen",
+    "owner": "teo",
+    "status": "com o Teo",
+    "description": "Caiu ao Homem do Chapéu. Crachá: 'LÚMEN — Eng. R. Vargas'."
+   }
+  ],
+  "state": {
+   "current_status": "O Teo sabe que o pai trabalhava na Lúmen e que a empresa pagou para fechar a casa 17. Quer entrar na Lúmen."
+  },
+  "choice": {
+   "question": "Como o Teo deve entrar na Lúmen?",
+   "options": [
+    "Pedir ajuda à Nina",
+    "Pelo túnel da torre",
+    "Fingir que vai a uma entrevista"
+   ]
+  }
+ },
+ "publish": {
+  "title": "O HOMEM DO CHAPÉU FUGIU… E DEIXOU CAIR ISTO! | Cartoon City Stories Ep.6",
+  "description": "Persegui o homem do chapéu… e ele deixou cair uma chave da minha casa, com um crachá da Lúmen e o nome do meu pai. E o senhorio confessou tudo. Episódio 6 de Cartoon City Stories.",
+  "hashtags": [
+   "#cartooncitystories",
+   "#animação",
+   "#historias",
+   "#misterio",
+   "#storytime",
+   "#desenhoanimado",
+   "#serie",
+   "#fyp",
+   "#shorts"
+  ]
+ }
+}
