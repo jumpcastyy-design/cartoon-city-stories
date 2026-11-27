@@ -1,0 +1,184 @@
+{
+  "number": 4,
+  "title": "A MÉDICA SABIA O MEU NOME… E A LETRA DELA ME GELOU!",
+  "logline": "O Agente Matias mostra ao Teo o caso da família Vargas, desaparecida em 2006. No hospital, a Dra. Helena reconhece-o — e a letra dela é a mesma da carta anónima.",
+  "target_duration": 100,
+  "beats": [
+    {"id": "b01", "location": "delegacia", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "tired"}],
+     "narration": {"speaker": "teo", "text": "Eu estava desaparecido... numa cidade onde eu jurava nunca ter pisado.", "delivery": "hook", "emphasis": ["desaparecido"]},
+     "sfx": ["impact"], "transition": "cut"},
+
+    {"id": "b02", "location": "delegacia", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "matias", "x": 0.35, "action": "walk_in", "from": "left", "facing": "right", "expression": "neutral"},
+              {"id": "teo", "x": 0.66, "action": "walk_in", "from": "left", "facing": "right", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "O Agente Matias me levou direto pra delegacia. Ainda de madrugada.", "delivery": "serious", "emphasis": ["delegacia"]},
+     "sfx": ["footsteps"], "transition": "dip"},
+
+    {"id": "b03", "location": "delegacia_int", "time": "dawn", "mood": "mystery", "prop": "newspaper",
+     "prop_text": "Família Vargas desaparece sem deixar rastro",
+     "narration": {"speaker": "teo", "text": "Ele abriu uma pasta velha. A manchete dizia: família Vargas desaparece sem deixar rastro.", "delivery": "mystery", "emphasis": ["Vargas"]},
+     "sfx": ["paper"], "transition": "cut"},
+
+    {"id": "b04", "location": "delegacia_int", "time": "dawn", "mood": "tense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "expression": "thinking"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "Pai, mãe e um menino de sete anos. A casa dezessete ficou trancada desde então.", "delivery": "dialog", "emphasis": ["menino"]},
+     "transition": "cut"},
+
+    {"id": "b05", "location": "delegacia_int", "time": "dawn", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "shocked"}],
+     "narration": {"speaker": "teo", "text": "Vargas. O meu sobrenome.", "delivery": "suspense", "emphasis": ["sobrenome"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b06", "location": "delegacia_int", "time": "dawn", "mood": "sad",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "sad"},
+              {"id": "matias", "x": 0.7, "facing": "left", "expression": "worried"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "Um ano depois, acharam o menino numa estrada, longe daqui. Sem nenhuma memória.", "delivery": "dialog", "emphasis": ["memória"]},
+     "transition": "cut"},
+
+    {"id": "b07", "location": "delegacia_int", "time": "dawn", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "expression": "worried", "action": "look_around"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "E o caso foi encerrado... por ordem de alguém muito acima dele.", "delivery": "suspense", "emphasis": ["encerrado"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b08", "location": "delegacia_int", "time": "dawn", "mood": "tense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "suspicious", "action": "cross_arms"}],
+     "narration": {"speaker": "teo", "text": "Então eu perguntei sobre o homem do chapéu.", "delivery": "serious", "emphasis": ["chapéu"]},
+     "transition": "cut"},
+
+    {"id": "b09", "location": "delegacia_int", "time": "dawn", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "zoom_punch", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "expression": "scared", "sweat": true}],
+     "narration": {"speaker": "teo", "text": "O policial que não tinha medo de nada... ficou pálido.", "delivery": "suspense", "emphasis": ["pálido"]},
+     "sfx": ["sting"], "transition": "cut"},
+
+    {"id": "b10", "location": "delegacia_int", "time": "dawn", "mood": "tense",
+     "camera": {"type": "medium", "move": "pan_left", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "action": "shake_head", "expression": "worried"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "E disse só isto: não confie em ninguém que pareça saber demais.", "delivery": "dialog", "emphasis": ["ninguém"]},
+     "transition": "cut"},
+
+    {"id": "b11", "location": "delegacia_int", "time": "dawn", "mood": "funny",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "shrug", "expression": "smug"}],
+     "narration": {"speaker": "teo", "text": "Ótimo conselho. Vindo de quem parecia saber demais.", "delivery": "funny", "emphasis": ["demais"]},
+     "sfx": ["pop"], "transition": "whip"},
+
+    {"id": "b12", "location": "hospital", "time": "day", "mood": "neutral",
+     "camera": {"type": "wide", "move": "tilt_up"},
+     "cast": [{"id": "teo", "x": 0.45, "action": "walk_in", "from": "left", "facing": "right", "expression": "neutral"}],
+     "narration": {"speaker": "teo", "text": "Pra confirmar quem eu era, ele me mandou fazer um exame no Hospital São Lucas.", "delivery": "serious", "emphasis": ["exame"]},
+     "sfx": ["city"], "transition": "dip"},
+
+    {"id": "b13", "location": "hospital", "time": "day", "mood": "warm",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "neutral"},
+              {"id": "helena", "x": 0.7, "action": "walk_in", "from": "right", "facing": "left", "expression": "happy"}],
+     "narration": {"speaker": "teo", "text": "A médica que me atendeu se chamava Helena.", "delivery": "mystery", "emphasis": ["Helena"]},
+     "sfx": ["footsteps"], "transition": "cut"},
+
+    {"id": "b14", "location": "hospital", "time": "day", "mood": "warm",
+     "camera": {"type": "close", "move": "push_in", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "happy"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Ela sorriu como se me conhecesse. E disse: você cresceu bem, Teo.", "delivery": "dialog", "emphasis": ["cresceu"]},
+     "transition": "cut"},
+
+    {"id": "b15", "location": "hospital", "time": "day", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "surprised"}],
+     "narration": {"speaker": "teo", "text": "Eu conhecia aquela voz.", "delivery": "suspense", "emphasis": ["voz"]},
+     "sfx": ["heartbeat"], "transition": "flash"},
+
+    {"id": "b16", "location": "hospital", "time": "day", "mood": "sad",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "sad"}],
+     "narration": {"speaker": "teo", "text": "Era a enfermeira do orfanato. A única pessoa que cuidava de mim quando eu ficava doente.", "delivery": "serious", "emphasis": ["orfanato"]},
+     "transition": "cut"},
+
+    {"id": "b17", "location": "hospital", "time": "day", "mood": "tense",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "surprised", "hold": "note"},
+              {"id": "helena", "x": 0.7, "facing": "left", "action": "give", "hold": "note", "expression": "worried"}],
+     "speaker": "helena",
+     "narration": {"speaker": "teo", "text": "Antes que eu perguntasse qualquer coisa, ela me entregou uma receita e saiu apressada.", "delivery": "suspense", "emphasis": ["receita"]},
+     "transition": "cut"},
+
+    {"id": "b18", "location": "hospital", "time": "day", "mood": "suspense", "prop": "note", "prop_text": "Volte amanhã. Sozinho.",
+     "narration": {"speaker": "teo", "text": "No papel, só uma frase: volte amanhã. Sozinho.", "delivery": "suspense", "emphasis": ["Sozinho"]},
+     "sfx": ["paper"], "transition": "cut"},
+
+    {"id": "b19", "location": "hospital", "time": "day", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "thinking", "hold": "note"}],
+     "narration": {"speaker": "teo", "text": "Mas não foi a frase que me gelou. Foi a letra.", "delivery": "suspense", "emphasis": ["letra"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b20", "location": "hospital", "time": "day", "mood": "mystery", "prop": "letter",
+     "prop_text": "Rua das Glicínias, 17. Está na hora de você voltar.",
+     "narration": {"speaker": "teo", "text": "Era a mesma letra da carta que me trouxe pra Valmira.", "delivery": "suspense", "emphasis": ["mesma", "letra"]},
+     "sfx": ["sting"], "transition": "flash"},
+
+    {"id": "b21", "location": "hospital", "time": "sunset", "mood": "mystery",
+     "camera": {"type": "wide", "move": "pull_out"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "hold": "note", "expression": "worried"},
+              {"id": "helena", "x": 0.62, "action": "walk_out", "to": "right", "delay": 0.6}],
+     "narration": {"speaker": "teo", "text": "A pessoa que me chamou de volta esteve na minha frente o tempo todo.", "delivery": "mystery", "emphasis": ["tempo", "todo"]},
+     "sfx": ["wind"], "transition": "dip"},
+
+    {"id": "b22", "location": "hospital", "time": "sunset", "mood": "mystery",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined", "hold": "note"}],
+     "narration": {"speaker": "teo", "text": "Amanhã, eu volto. Sozinho.", "delivery": "serious", "emphasis": ["Sozinho"]},
+     "sfx": ["riser"], "transition": "cut", "end_hold": 2.4}
+  ],
+  "music": [
+    {"from": "b01", "track": "mystery"},
+    {"from": "b04", "track": "tension"},
+    {"from": "b06", "track": "sad"},
+    {"from": "b07", "track": "tension"},
+    {"from": "b11", "track": "funny"},
+    {"from": "b12", "track": "hope"},
+    {"from": "b16", "track": "sad"},
+    {"from": "b17", "track": "tension"},
+    {"from": "b21", "track": "mystery"}
+  ],
+  "end_card": {"text": "CONTINUA…", "sub": "Porque é que a Helena chamou o Teo de volta?"},
+  "continuity": {
+    "summary": "O Agente Matias levou o Teo à delegacia e mostrou-lhe o caso de 2006: a família Vargas (pai, mãe e um menino de sete anos) desapareceu da casa 17 sem deixar rastro. Um ano depois, o menino foi encontrado numa estrada longe de Valmira, sem memória. O caso foi encerrado por ordem de alguém muito acima do Matias. Quando o Teo perguntou pelo Homem do Chapéu, o Matias ficou pálido e avisou-o para não confiar em ninguém que pareça saber demais. No Hospital São Lucas, a Dra. Helena reconheceu o Teo: era a enfermeira do orfanato onde ele cresceu. Ela entregou-lhe uma receita a dizer 'Volte amanhã. Sozinho.' — escrita com a mesma letra da carta anónima que o trouxe a Valmira.",
+    "events": [
+      {"description": "O Matias mostrou o caso de 2006: a família Vargas (pai, mãe e menino de 7 anos) desapareceu da casa 17 sem deixar rastro.", "characters": ["matias", "teo"], "location": "delegacia", "importance": 3},
+      {"description": "Um ano depois, o menino Vargas foi encontrado numa estrada longe de Valmira, sem memória. O Teo é esse menino.", "characters": ["teo"], "location": "delegacia", "importance": 3},
+      {"description": "O caso foi encerrado por ordem de alguém muito acima do Matias.", "characters": ["matias"], "location": "delegacia", "importance": 2},
+      {"description": "O Matias ficou pálido ao ouvir falar do Homem do Chapéu e disse ao Teo para não confiar em quem parece saber demais.", "characters": ["matias", "teo", "chapeu"], "location": "delegacia", "importance": 2},
+      {"description": "A Dra. Helena reconheceu o Teo: era a enfermeira do orfanato onde ele cresceu.", "characters": ["helena", "teo"], "location": "hospital", "importance": 3},
+      {"description": "A Helena deu ao Teo uma receita a dizer 'Volte amanhã. Sozinho.', com a mesma letra da carta anónima. Foi ela quem o chamou a Valmira.", "characters": ["helena", "teo"], "location": "hospital", "importance": 3}
+    ],
+    "relationships": [
+      {"a": "teo", "b": "helena", "kind": "enfermeira do orfanato / remetente da carta", "strength": 55, "notes": "Cuidou dele em criança. Escreveu a carta que o trouxe a Valmira."},
+      {"a": "teo", "b": "matias", "kind": "polícia que conhece o caso", "strength": 40, "notes": "Mostrou-lhe o processo, mas tem medo do Homem do Chapéu."}
+    ],
+    "items": [
+      {"id": "receita_helena", "name": "Receita da Dra. Helena", "owner": "teo", "status": "com o Teo", "description": "'Volte amanhã. Sozinho.' Mesma letra da carta anónima."},
+      {"id": "recorte_2006", "name": "Jornal de 2006", "owner": "matias", "status": "na delegacia", "description": "Família Vargas desaparece sem deixar rastro."}
+    ],
+    "state": {"current_status": "O Teo sabe que é o menino Vargas desaparecido em 2006 e que foi a Dra. Helena quem escreveu a carta. Ela pediu-lhe que voltasse ao hospital no dia seguinte, sozinho."},
+    "choice": {"question": "O Teo deve contar ao Matias sobre a Helena?", "options": ["Contar tudo ao Matias", "Ir sozinho, como ela pediu", "Levar a Nina escondida"]}
+  },
+  "publish": {
+    "title": "A MÉDICA SABIA O MEU NOME… E A LETRA DELA ME GELOU! | Cartoon City Stories Ep.4",
+    "description": "O polícia mostrou-me o caso de 2006: a família Vargas desapareceu da casa 17. Eu sou o menino que encontraram sem memória. E a médica do hospital… escreveu a carta que me trouxe a Valmira. Episódio 4 de Cartoon City Stories. Comenta: o Teo deve contar ao Matias?",
+    "hashtags": ["#cartooncitystories", "#animação", "#historias", "#misterio", "#storytime", "#desenhoanimado", "#serie", "#fyp", "#shorts"]
+  }
+}

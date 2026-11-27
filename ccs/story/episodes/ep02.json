@@ -1,0 +1,185 @@
+{
+  "number": 2,
+  "title": "PERGUNTEI QUEM MOROU NA MINHA CASA… E A VIZINHA FICOU COM MEDO!",
+  "logline": "Teo tenta descobrir quem morava na casa 17, arranja o primeiro emprego no Café Lua e descobre que o Homem do Chapéu pergunta por ele todas as noites.",
+  "target_duration": 95,
+  "beats": [
+    {"id": "b01", "location": "casa17_int", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "suspicious", "hold": "note"}],
+     "narration": {"speaker": "teo", "text": "Na minha segunda manhã em Valmira, descobri que aqui todo mundo sabe guardar segredo.", "delivery": "hook", "emphasis": ["segredo"]},
+     "sfx": ["impact"], "transition": "cut"},
+
+    {"id": "b02", "location": "casa17_int", "time": "dawn", "mood": "mystery", "prop": "photo", "prop_text": "Valmira, 2006",
+     "narration": {"speaker": "teo", "text": "Eu tinha uma foto, um bilhete com o meu nome... e nenhuma resposta.", "delivery": "mystery", "emphasis": ["resposta"]},
+     "sfx": ["paper"], "transition": "whip"},
+
+    {"id": "b03", "location": "rua_glicinias", "time": "day", "mood": "warm",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "action": "knock", "facing": "right"},
+              {"id": "celeste", "x": 0.72, "action": "walk_in", "from": "right", "facing": "left", "expression": "happy"}],
+     "narration": {"speaker": "teo", "text": "Então fui bater na porta do quinze.", "delivery": "serious", "emphasis": ["quinze"]},
+     "sfx": ["knock", "birds"], "transition": "dip"},
+
+    {"id": "b04", "location": "casa_celeste", "time": "day", "mood": "warm",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.32, "facing": "right", "hold": "cup"},
+              {"id": "celeste", "x": 0.68, "facing": "left", "expression": "happy", "action": "laugh"}],
+     "speaker": "celeste",
+     "narration": {"speaker": "celeste", "text": "Dona Celeste me serviu café, bolo... e falou de tudo. Menos da casa dezessete.", "delivery": "dialog", "emphasis": ["Menos"]},
+     "transition": "cut"},
+
+    {"id": "b05", "location": "casa_celeste", "time": "day", "mood": "tense",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "celeste"},
+     "cast": [{"id": "teo", "x": 0.22, "action": "give", "hold": "note", "facing": "right"},
+              {"id": "celeste", "x": 0.62, "expression": "shocked", "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "Quando mostrei a foto, ela quase derrubou a xícara.", "delivery": "suspense", "emphasis": ["xícara"]},
+     "sfx": ["sting"], "transition": "cut"},
+
+    {"id": "b06", "location": "casa_celeste", "time": "day", "mood": "sad",
+     "camera": {"type": "medium", "move": "push_in", "focus": "celeste"},
+     "cast": [{"id": "celeste", "x": 0.5, "expression": "worried", "action": "sigh"}],
+     "speaker": "celeste",
+     "narration": {"speaker": "celeste", "text": "Ela disse: essa família foi embora numa noite. Sem se despedir de ninguém.", "delivery": "dialog", "emphasis": ["noite"]},
+     "transition": "cut"},
+
+    {"id": "b07", "location": "casa_celeste", "time": "day", "mood": "suspense",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "celeste"},
+     "cast": [{"id": "celeste", "x": 0.5, "expression": "scared", "action": "look_around"}],
+     "speaker": "celeste",
+     "narration": {"speaker": "celeste", "text": "E depois me pediu pra nunca mais perguntar isso em voz alta.", "delivery": "suspense", "emphasis": ["nunca"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b08", "location": "rua_glicinias", "time": "day", "mood": "funny",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "shrug", "expression": "smug"}],
+     "narration": {"speaker": "teo", "text": "Ótimo. Um mistério, uma casa velha... e trezentos e quarenta reais no bolso.", "delivery": "funny", "emphasis": ["trezentos", "quarenta"]},
+     "sfx": ["pop"], "transition": "whip"},
+
+    {"id": "b09", "location": "rua_glicinias", "time": "day", "mood": "neutral", "prop": "wallet", "prop_text": "R$ 340",
+     "narration": {"speaker": "teo", "text": "Mistério não paga conta. Eu precisava de um emprego.", "delivery": "serious", "emphasis": ["emprego"]},
+     "sfx": ["cash"], "transition": "cut"},
+
+    {"id": "b10", "location": "avenida_principal", "time": "day", "mood": "neutral",
+     "camera": {"type": "wide", "move": "pan_right"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "walk", "to": "right", "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Passei a tarde batendo de porta em porta na Avenida Principal.", "delivery": "serious", "emphasis": ["porta"]},
+     "sfx": ["city", "footsteps"], "transition": "dip"},
+
+    {"id": "b11", "location": "oficina_bruno", "time": "day", "mood": "tense",
+     "camera": {"type": "medium", "move": "zoom_punch", "focus": "bruno"},
+     "cast": [{"id": "bruno", "x": 0.5, "action": "cross_arms", "expression": "angry"}],
+     "speaker": "bruno",
+     "narration": {"speaker": "bruno", "text": "O mecânico, Bruno, nem me deixou entrar: aqui a gente não contrata estranho.", "delivery": "dialog", "emphasis": ["estranho"]},
+     "transition": "cut"},
+
+    {"id": "b12", "location": "lumen", "time": "day", "mood": "funny",
+     "camera": {"type": "wide", "move": "tilt_up"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "tired", "action": "sigh"}],
+     "narration": {"speaker": "teo", "text": "Na Lúmen, mandaram eu deixar o currículo... na lixeira da entrada.", "delivery": "funny", "emphasis": ["lixeira"]},
+     "sfx": ["boing"], "transition": "whip"},
+
+    {"id": "b13", "location": "cafe_lua", "time": "sunset", "mood": "warm",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "action": "walk_in", "from": "left", "facing": "right"},
+              {"id": "nina", "x": 0.7, "hold": "cup", "facing": "left", "expression": "suspicious"}],
+     "narration": {"speaker": "teo", "text": "Até que entrei num café pequeno, com cheiro de pão quente. O Café Lua.", "delivery": "mystery", "emphasis": ["Lua"]},
+     "sfx": ["ding"], "transition": "dip"},
+
+    {"id": "b14", "location": "cafe_lua", "time": "sunset", "mood": "warm",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right"},
+              {"id": "nina", "x": 0.7, "facing": "left", "expression": "suspicious", "expression_to": "happy", "at": 0.6}],
+     "speaker": "nina",
+     "narration": {"speaker": "nina", "text": "A barista, Nina, me olhou de cima a baixo e disse: você é o cara do dezessete.", "delivery": "dialog", "emphasis": ["dezessete"]},
+     "transition": "cut"},
+
+    {"id": "b15", "location": "cafe_lua", "time": "sunset", "mood": "funny",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "surprised"}],
+     "narration": {"speaker": "teo", "text": "Pelo visto, eu já era famoso.", "delivery": "funny", "emphasis": ["famoso"]},
+     "sfx": ["pop"], "transition": "cut"},
+
+    {"id": "b16", "location": "cafe_lua", "time": "sunset", "mood": "happy",
+     "camera": {"type": "medium", "move": "push_in", "focus": "nina"},
+     "cast": [{"id": "nina", "x": 0.5, "action": "laugh", "hold": "cup"}],
+     "speaker": "nina",
+     "narration": {"speaker": "nina", "text": "Ela riu, me jogou um avental e disse: começa amanhã. Seis da manhã.", "delivery": "dialog", "emphasis": ["amanhã"]},
+     "transition": "cut"},
+
+    {"id": "b17", "location": "cafe_lua", "time": "sunset", "mood": "hope",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "joy"}],
+     "narration": {"speaker": "teo", "text": "Primeiro emprego em Valmira. Nada mal pra quem chegou ontem.", "delivery": "serious", "emphasis": ["emprego"]},
+     "transition": "cut"},
+
+    {"id": "b18", "location": "cafe_lua", "time": "sunset", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "nina"},
+     "cast": [{"id": "nina", "x": 0.5, "action": "look_around", "expression": "worried"}],
+     "speaker": "nina",
+     "narration": {"speaker": "nina", "text": "Mas, antes de eu sair, ela chegou perto e baixou a voz.", "delivery": "suspense", "emphasis": ["voz"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b19", "location": "cafe_lua", "time": "sunset", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "nina"},
+     "cast": [{"id": "nina", "x": 0.5, "expression": "scared"}],
+     "speaker": "nina",
+     "narration": {"speaker": "nina", "text": "Tem um homem de chapéu que vem aqui toda noite... e pergunta por você.", "delivery": "suspense", "emphasis": ["chapéu"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b20", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "wide", "move": "slow_zoom"},
+     "cast": [{"id": "teo", "x": 0.28, "facing": "right", "expression": "worried", "hold": "cup"}],
+     "narration": {"speaker": "teo", "text": "Naquela noite, fiquei no café até fechar. Às onze em ponto, a porta abriu.", "delivery": "suspense", "emphasis": ["onze"]},
+     "sfx": ["clock_tick", "door_creak"], "transition": "dip"},
+
+    {"id": "b21", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "chapeu"},
+     "cast": [{"id": "chapeu", "x": 0.5, "facing": "front"}],
+     "narration": {"speaker": "teo", "text": "E ele estava ali. Olhando direto pra mim.", "delivery": "suspense", "emphasis": ["mim"]},
+     "sfx": ["sting"], "transition": "flash"},
+
+    {"id": "b22", "location": "cafe_lua", "time": "night", "mood": "mystery",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Dessa vez, eu não ia deixar ele sumir.", "delivery": "serious", "emphasis": ["sumir"]},
+     "sfx": ["riser"], "transition": "cut", "end_hold": 2.4}
+  ],
+  "music": [
+    {"from": "b01", "track": "mystery"},
+    {"from": "b03", "track": "warm"},
+    {"from": "b05", "track": "tension"},
+    {"from": "b08", "track": "funny"},
+    {"from": "b10", "track": "city"},
+    {"from": "b13", "track": "warm"},
+    {"from": "b17", "track": "hope"},
+    {"from": "b18", "track": "tension"}
+  ],
+  "end_card": {"text": "CONTINUA…", "sub": "O Teo vai seguir o homem do chapéu?"},
+  "continuity": {
+    "summary": "Teo foi perguntar à Dona Celeste quem morava na casa 17. Ela contou que a família foi embora numa noite sem se despedir e assustou-se ao ver a fotografia de 2006, pedindo-lhe que nunca mais perguntasse em voz alta. Sem dinheiro, Teo procurou emprego: o Bruno recusou-o por ser estranho e a Lúmen ignorou-o. No Café Lua, a barista Nina reconheceu-o como 'o cara do dezessete' e deu-lhe emprego a começar às seis da manhã. Antes de ele sair, Nina contou que um homem de chapéu vai ao café todas as noites perguntar por ele. Às onze em ponto, o Homem do Chapéu Cinzento entrou e olhou diretamente para o Teo.",
+    "events": [
+      {"description": "A Dona Celeste contou que a família da casa 17 foi embora numa noite sem se despedir e pediu ao Teo que nunca mais perguntasse em voz alta.", "characters": ["celeste", "teo"], "location": "casa_celeste", "importance": 3},
+      {"description": "A Dona Celeste assustou-se ao ver a fotografia de 2006.", "characters": ["celeste", "teo"], "location": "casa_celeste", "importance": 2},
+      {"description": "O Bruno recusou dar emprego ao Teo: 'aqui a gente não contrata estranho'.", "characters": ["bruno", "teo"], "location": "oficina_bruno", "importance": 1},
+      {"description": "A Nina deu emprego ao Teo no Café Lua, a começar às seis da manhã.", "characters": ["nina", "teo"], "location": "cafe_lua", "importance": 2},
+      {"description": "A Nina contou que um homem de chapéu vai ao café todas as noites perguntar pelo Teo.", "characters": ["nina", "teo", "chapeu"], "location": "cafe_lua", "importance": 3},
+      {"description": "Às onze da noite, o Homem do Chapéu Cinzento entrou no Café Lua e olhou diretamente para o Teo.", "characters": ["chapeu", "teo"], "location": "cafe_lua", "importance": 3}
+    ],
+    "relationships": [
+      {"a": "teo", "b": "celeste", "kind": "vizinhos", "strength": 60, "notes": "Ela gosta dele, mas tem medo de falar sobre a casa 17."},
+      {"a": "teo", "b": "nina", "kind": "colegas de trabalho", "strength": 50, "notes": "Deu-lhe emprego e confiou-lhe o segredo do homem do chapéu."},
+      {"a": "teo", "b": "bruno", "kind": "desconfiança", "strength": 15, "notes": "Recusou-o por ser estranho."}
+    ],
+    "items": [
+      {"id": "avental_cafe_lua", "name": "Avental do Café Lua", "owner": "teo", "status": "com o Teo", "description": "Dado pela Nina no primeiro dia de trabalho."}
+    ],
+    "state": {"teo_job": "Ajudante no Café Lua (turno das 6h)", "teo_money": 340, "current_status": "Teo trabalha no Café Lua. O Homem do Chapéu Cinzento acabou de entrar no café e está a olhar para ele."},
+    "choice": {"question": "O que o Teo deve fazer agora?", "options": ["Falar com o homem ali mesmo", "Fingir que não viu e segui-lo depois", "Chamar a Nina"]}
+  },
+  "publish": {
+    "title": "PERGUNTEI QUEM MOROU NA MINHA CASA… E A VIZINHA FICOU COM MEDO! | Cartoon City Stories Ep.2",
+    "description": "A Dona Celeste sabe quem morava na casa 17… mas tem medo de dizer. O Teo arranja o primeiro emprego no Café Lua e descobre que um homem de chapéu pergunta por ele todas as noites. Episódio 2 de Cartoon City Stories. Comenta: o que o Teo deve fazer?",
+    "hashtags": ["#cartooncitystories", "#animação", "#historias", "#misterio", "#storytime", "#desenhoanimado", "#serie", "#fyp", "#shorts"]
+  }
+}

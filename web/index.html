@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartoon City Stories — Fábrica de Episódios</title>
+<style>
+:root{--bg:#0f1220;--panel:#181c2e;--panel2:#20253b;--line:#2c3350;--txt:#e8eaf3;--mut:#8f96b3;--acc:#ffd60a;--acc2:#2a9d8f;--red:#e63946}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--txt)}
+header{display:flex;align-items:center;gap:16px;padding:14px 24px;border-bottom:1px solid var(--line);background:#12162a;position:sticky;top:0;z-index:5}
+header h1{font-size:19px;margin:0;letter-spacing:.5px}header h1 b{color:var(--acc)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav button{background:none;border:0;color:var(--mut);padding:8px 12px;border-radius:8px;cursor:pointer;font-size:14px}
+nav button.on{background:var(--panel2);color:var(--txt)}
+.badges{margin-left:auto;display:flex;gap:8px}.badge{font-size:12px;padding:4px 10px;border-radius:20px;background:var(--panel2);color:var(--mut)}
+.badge.ok{color:#7ee2b8}.badge.no{color:#ff8a8a}
+main{padding:22px 24px;max-width:1400px;margin:auto}section{display:none}section.on{display:block}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:1.1fr .9fr}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.g2,.g3{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h2{font-size:15px;margin:0 0 12px;color:var(--mut);text-transform:uppercase;letter-spacing:1px}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{width:100%;background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:inherit}
+textarea{min-height:90px;resize:vertical}
+.row{display:flex;gap:10px;align-items:end}.row>*{flex:1}
+button.btn{background:var(--panel2);color:var(--txt);border:1px solid var(--line);padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:600}
+button.btn:hover{border-color:var(--mut)}button.big{background:var(--acc);color:#111;border:0;font-size:16px;padding:13px 20px}
+button.green{background:var(--acc2);border:0;color:#fff}button:disabled{opacity:.45;cursor:not-allowed}
+.bar{height:10px;background:var(--panel2);border-radius:6px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc2),var(--acc));transition:width .4s}
+pre.log{background:#0b0e1a;border-radius:8px;padding:10px;font-size:12px;max-height:220px;overflow:auto;white-space:pre-wrap;color:#b9c0dd}
+.player{display:flex;gap:16px;align-items:flex-start}video{width:300px;aspect-ratio:9/16;background:#000;border-radius:12px}
+.beats{max-height:520px;overflow:auto}.beat{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:8px;border-bottom:1px solid var(--line);font-size:13px}
+.beat .id{color:var(--mut);font-family:monospace}.beat .tags{color:var(--mut);font-size:11px;margin-top:3px}.beat em{color:var(--acc);font-style:normal;font-weight:700}
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.ch{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}.ch img{width:100%;display:block}
+.ch div{padding:12px;font-size:13px}.ch b{font-size:15px}.ch p{color:var(--mut);margin:6px 0}
+.locs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}.loc{background:var(--panel);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.loc img{width:100%;display:block}.loc div{padding:8px;font-size:12px}.loc .sec{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;background:var(--panel2)}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}.modal.on{display:flex}
+.modal .card{max-width:480px;width:92%}.warn{color:#ffb4b4}.muted{color:var(--mut);font-size:13px}
+.slider{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;margin:8px 0}.slider span{text-align:right;font-family:monospace}
+.toast{position:fixed;bottom:20px;right:20px;background:var(--panel2);border:1px solid var(--line);padding:12px 16px;border-radius:10px;display:none;max-width:420px;z-index:30}
+</style>
+</head>
+<body>
+<header>
+  <h1>CARTOON CITY <b>STORIES</b></h1>
+  <nav id="nav">
+    <button data-s="prod" class="on">Produção</button><button data-s="hist">Episódios</button>
+    <button data-s="chars">Personagens</button><button data-s="locs">Cenários</button>
+    <button data-s="mem">Memória</button><button data-s="voice">Voz</button><button data-s="subs">Legendas e áudio</button>
+  </nav>
+  <div class="badges"><span class="badge" id="bEleven">ElevenLabs</span><span class="badge" id="bClaude">Claude</span></div>
+</header>
+<main>
+<!-- PRODUÇÃO -->
+<section id="prod" class="on">
+ <div class="grid g2">
+  <div class="card">
+   <h2>Nova história</h2>
+   <div class="row">
+    <div><label>Episódio</label><select id="epSel"></select></div>
+    <div><label>Duração</label><select id="dur"><option value="45">45 s</option><option value="60">60 s</option><option value="75" selected>75 s</option><option value="90">90 s</option><option value="120">120 s</option></select></div>
+    <div><label>Escritor</label><select id="engine"><option value="claude">Claude (IA, pago)</option><option value="offline" selected>Offline (modelos, grátis)</option></select></div>
+   </div>
+   <label>Ideia do episódio</label>
+   <textarea id="idea" placeholder="Ex.: O Teo procura o primeiro emprego e acaba no Café Lua…"></textarea>
+   <div class="row" style="margin-top:12px">
+    <button class="btn big" id="btnStory">✦ NOVA HISTÓRIA</button>
+   </div>
+   <hr style="border-color:var(--line);margin:18px 0">
+   <h2>Produzir vídeo</h2>
+   <div class="row">
+    <div><label>Voz</label><select id="voiceSel"><option value="eleven">Will — ElevenLabs (final)</option><option value="import">Os meus áudios (pasta voz/)</option><option value="draft" selected>Rascunho do Windows (grátis, NÃO é a Will)</option><option value="mute">Sem voz (só tempos)</option></select></div>
+    <div><label>Qualidade</label><select id="quality"><option value="preview">Pré-visualização (15 fps)</option><option value="final">Final (30 fps)</option></select></div>
+   </div>
+   <label>Narração completa (um ficheiro, ex.: gerado no site do ElevenLabs) — divide automaticamente pelas falas</label>
+   <div class="row"><input type="file" id="narFile" accept="audio/*"><button class="btn" id="btnNar" style="flex:0 0 auto">⇪ Carregar narração</button></div>
+   <div class="row" style="margin-top:12px">
+    <button class="btn big" id="btnGo">▶ GERAR VÍDEO</button>
+    <button class="btn green" id="btnExport">⇩ EXPORTAR</button>
+    <button class="btn" id="btnCanon" title="Torna o episódio oficial na memória da série">✔ Canonizar</button>
+   </div>
+   <div class="bar"><i id="pbar"></i></div><div class="muted" id="pmsg">—</div>
+   <pre class="log" id="log"></pre>
+  </div>
+  <div class="card">
+   <h2>Pré-visualização</h2>
+   <div class="player">
+    <video id="vid" controls playsinline></video>
+    <div style="flex:1">
+     <div id="epTitle" style="font-weight:700;font-size:17px">—</div>
+     <div class="muted" id="epInfo"></div>
+     <label>Áudio da mistura</label><audio id="aud" controls style="width:100%"></audio>
+     <label>Capa</label><img id="cover" style="width:140px;border-radius:8px;display:none">
+     <div id="exports" class="muted" style="margin-top:10px"></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <h2>Roteiro (beats)</h2>
+  <div class="row" style="margin-bottom:8px"><span class="muted" id="beatInfo"></span><button class="btn" id="btnEditJson" style="flex:0 0 auto">Editar JSON</button></div>
+  <div class="beats" id="beats"></div>
+  <textarea id="jsonEd" style="display:none;min-height:400px;font-family:monospace;font-size:12px"></textarea>
+  <button class="btn" id="btnSaveJson" style="display:none;margin-top:8px">Guardar roteiro</button>
+ </div>
+</section>
+
+<!-- HISTÓRICO -->
+<section id="hist"><div class="card"><h2>Histórico de episódios</h2><table id="histT"></table></div></section>
+<!-- PERSONAGENS -->
+<section id="chars"><div class="chars" id="charGrid"></div></section>
+<!-- CENÁRIOS -->
+<section id="locs"><div class="row" style="max-width:300px;margin-bottom:14px"><div><label>Hora do dia</label><select id="locTime"><option value="day">Dia</option><option value="dawn">Amanhecer</option><option value="sunset">Pôr do sol</option><option value="night">Noite</option></select></div></div><div class="locs" id="locGrid"></div></section>
+<!-- MEMÓRIA -->
+<section id="mem"><div class="grid g2"><div class="card"><h2>Acontecimentos</h2><table id="evT"></table></div><div class="card"><h2>Estado da série</h2><div id="stateBox" class="muted"></div><h2 style="margin-top:16px">Relações</h2><table id="relT"></table><h2 style="margin-top:16px">Objetos</h2><table id="itT"></table><h2 style="margin-top:16px">Escolhas do público</h2><div id="chBox"></div></div></div></section>
+<!-- VOZ -->
+<section id="voice"><div class="grid g2">
+ <div class="card"><h2>Voz Will (ElevenLabs)</h2>
+  <div id="willBox" class="muted"></div>
+  <div class="row" style="margin-top:10px"><button class="btn" id="btnFindWill">Procurar a voz Will na conta</button><button class="btn" id="btnSub">Ver créditos</button></div>
+  <div id="willCands" class="muted" style="margin-top:8px"></div>
+  <h2 style="margin-top:18px">Personalidade: lento, confiante e distante</h2>
+  <div id="voiceSliders"></div>
+  <label>Modelo</label><select id="vModel"><option value="eleven_multilingual_v2">eleven_multilingual_v2 (recomendado PT)</option></select>
+  <button class="btn" id="btnSaveVoice" style="margin-top:12px">Guardar definições</button>
+  <p class="muted">Ajustes automáticos por frase: mistério (mais lento e estável), suspense (pausas maiores), conversa (mais natural), sério (firme), engraçado (entoação mais leve).</p>
+ </div>
+ <div class="card"><h2>Testar a voz</h2>
+  <label>Frase</label><input id="vText" value="Cheguei a uma cidade onde ninguém me conhecia.">
+  <div class="row"><div><label>Interpretação</label><select id="vDel"><option>mystery</option><option>suspense</option><option>dialog</option><option>serious</option><option>funny</option><option>hook</option></select></div>
+  <div><label>Motor</label><select id="vEng"><option value="eleven">Will (ElevenLabs)</option><option value="draft">Rascunho Windows</option></select></div></div>
+  <button class="btn" id="btnTestVoice" style="margin-top:12px">▶ Ouvir</button>
+  <audio id="vAud" controls style="width:100%;margin-top:12px"></audio>
+ </div>
+</div></section>
+<!-- LEGENDAS E ÁUDIO -->
+<section id="subs"><div class="grid g2">
+ <div class="card"><h2>Legendas</h2>
+  <div class="slider"><label>Tamanho</label><input type="range" id="sSize" min="60" max="130"><span id="sSizeV"></span></div>
+  <div class="slider"><label>Posição vertical</label><input type="range" id="sY" min="900" max="1500"><span id="sYV"></span></div>
+  <div class="slider"><label>Palavras por bloco</label><input type="range" id="sMax" min="1" max="5"><span id="sMaxV"></span></div>
+  <div class="row"><div><label>Cor do texto</label><input type="color" id="sColor"></div><div><label>Cor de destaque</label><input type="color" id="sHi"></div><div><label>Maiúsculas</label><select id="sUp"><option value="1">Sim</option><option value="0">Não</option></select></div></div>
+  <button class="btn" id="btnSaveSubs" style="margin-top:12px">Guardar</button>
+  <h2 style="margin-top:22px">Áudio</h2>
+  <div class="slider"><label>Volume da música</label><input type="range" id="aMusic" min="0" max="100"><span id="aMusicV"></span></div>
+  <div class="slider"><label>Efeitos sonoros</label><input type="range" id="aSfx" min="0" max="100"><span id="aSfxV"></span></div>
+  <div class="slider"><label>Ducking (baixar música na voz)</label><input type="range" id="aDuck" min="0" max="95"><span id="aDuckV"></span></div>
+  <button class="btn" id="btnSaveAudio" style="margin-top:12px">Guardar</button>
+  <p class="muted">Música e efeitos são sintetizados pelo próprio sistema (originais, sem direitos de terceiros).</p>
+ </div>
+ <div class="card"><h2>Pré-visualização das legendas</h2><img id="subPrev" style="width:300px;border-radius:12px"></div>
+</div></section>
+</main>
+
+<div class="modal" id="modal"><div class="card"><h2 id="mTitle">Confirmar custo</h2><div id="mBody"></div>
+ <div class="row" style="margin-top:16px"><button class="btn" id="mNo">Cancelar</button><button class="btn big" id="mYes">Autorizo</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s); let S={}, curEp=null, curScript=null, polling=null;
+const api=async(u,o={})=>{const r=await fetch(u,{headers:{'Content-Type':'application/json'},...o,body:o.body?JSON.stringify(o.body):undefined});const j=await r.json().catch(()=>({ok:false,error:r.statusText}));j._status=r.status;return j};
+const toast=(m,ms=4500)=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',ms)};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function confirmCost(title,html){return new Promise(res=>{$('#mTitle').textContent=title;$('#mBody').innerHTML=html;$('#modal').classList.add('on');
+ $('#mYes').onclick=()=>{$('#modal').classList.remove('on');res(true)};$('#mNo').onclick=()=>{$('#modal').classList.remove('on');res(false)}})}
+
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));$('#'+b.dataset.s).classList.add('on');({hist:loadHist,chars:loadChars,locs:loadLocs,mem:loadMem,subs:subPrev}[b.dataset.s]||(()=>{}))()});
+
+async function loadState(){S=await api('/api/state');
+ if(S.project){const im=await api('/api/world/reload',{method:'POST',body:{}});if(im.imported&&im.imported.length)toast('Roteiro(s) novo(s): '+im.imported.map(x=>'Ep.'+x.episode).join(', '));
+  $('header h1').textContent=(S.series_title||'Projeto').toUpperCase();document.title=(S.series_title||'Projeto')+' — Estúdio';
+  const eg=$('#engine');if(!eg.querySelector('option[value=chat]')){eg.insertAdjacentHTML('afterbegin','<option value="chat">Claude no chat (grátis)</option>');eg.querySelector('option[value=offline]').remove()}eg.value=S.keys.anthropic?eg.value:'chat';
+  $('#idea').placeholder='Escreve a ideia para este episódio… (o Claude escreve o roteiro no chat)'}
+ $('#bEleven').className='badge '+(S.keys.elevenlabs?'ok':'no');$('#bEleven').textContent='ElevenLabs '+(S.keys.elevenlabs?'✓':'✗ sem chave');
+ $('#bClaude').className='badge '+(S.keys.anthropic?'ok':'no');$('#bClaude').textContent='Claude '+(S.keys.anthropic?'✓':'✗ sem chave');
+ const eps=(await api('/api/episodes')).episodes; const sel=$('#epSel'); sel.innerHTML='';
+ eps.forEach(e=>sel.add(new Option(`Ep. ${e.number} — ${e.title||'(sem título)'}`,e.number)));
+ sel.add(new Option(`Ep. ${S.next_episode} — NOVO`,S.next_episode)); if(curEp===null)curEp=S.next_episode>1?S.next_episode-1:1;sel.value=curEp;
+ $('#willBox').innerHTML=S.will.voice_id?`Voz guardada: <b>${esc(S.will.name||'Will')}</b> — ID <code>${esc(S.will.voice_id)}</code>`:(S.keys.elevenlabs?'Voz Will ainda não procurada.':'<span class="warn">Define ELEVENLABS_API_KEY no ficheiro .env para usar a voz Will.</span>');
+ buildVoice();buildSubs();}
+$('#epSel').onchange=()=>{curEp=+$('#epSel').value;loadEpisode()};
+
+async function loadEpisode(){const r=await api('/api/episode/'+curEp); if(!r.ok){curScript=null;$('#beats').innerHTML='<p class="muted">Sem roteiro. Escreve uma ideia e carrega em NOVA HISTÓRIA.</p>';$('#epTitle').textContent='Episódio '+curEp;return}
+ const e=r.episode; curScript=e.script; $('#epTitle').textContent=e.title||('Episódio '+curEp);
+ $('#epInfo').innerHTML=`Estado: <span class="pill">${esc(e.status)}</span> ${e.canon?'<span class="pill">canónico</span>':''}`;
+ const m=e.meta||{}; if(m.video){$('#vid').src=`/media/episodes/ep${String(curEp).padStart(2,'0')}/${m.video}?t=${Date.now()}`;$('#epInfo').innerHTML+=`<br>${m.duration}s · voz: ${esc(m.voice)} · ${m.fps} fps`}
+ if(r.files['audio_mix.wav'])$('#aud').src=r.files['audio_mix.wav']+'?t='+Date.now();
+ if(r.files['capa.jpg']){$('#cover').src=r.files['capa.jpg']+'?t='+Date.now();$('#cover').style.display='block'}
+ renderBeats();}
+function renderBeats(){if(!curScript)return;const b=curScript.beats;$('#beatInfo').textContent=`${b.length} beats · ${curScript.beats.reduce((a,x)=>a+x.narration.text.length,0)} caracteres de narração`;
+ $('#beats').innerHTML=b.map(x=>{let t=esc(x.narration.text);(x.narration.emphasis||[]).forEach(w=>{t=t.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'<em>$1</em>')});
+  const shot=x.prop?`detalhe: ${x.prop}`:`${x.camera.type}/${x.camera.move} · ${x.cast.map(c=>c.id+(c.action!=='idle'?':'+c.action:'')).join(', ')}`;
+  return `<div class="beat"><div class="id">${x.id}</div><div>${t}<div class="tags">${x.location} · ${x.time} · ${x.mood} · ${x.narration.delivery} · ${shot}${x.sfx.length?' · sfx: '+x.sfx.join(','):''}</div></div></div>`}).join('');}
+$('#btnEditJson').onclick=()=>{const on=$('#jsonEd').style.display==='none';$('#jsonEd').style.display=on?'block':'none';$('#btnSaveJson').style.display=on?'inline-block':'none';$('#beats').style.display=on?'none':'block';if(on)$('#jsonEd').value=JSON.stringify(curScript,null,1)};
+$('#btnSaveJson').onclick=async()=>{let j;try{j=JSON.parse($('#jsonEd').value)}catch(e){return toast('JSON inválido: '+e.message)}const r=await api(`/api/episode/${curEp}/script`,{method:'PUT',body:{script:j}});if(!r.ok)return toast(r.error);curScript=r.script;toast('Roteiro guardado'+(r.warnings.length?' com avisos: '+r.warnings.join('; '):''));$('#btnEditJson').click();renderBeats()};
+
+async function runJob(jid,onDone){$('#log').textContent='';clearInterval(polling);polling=setInterval(async()=>{const r=await api('/api/job/'+jid);if(!r.ok)return;const j=r.job;
+ $('#pbar').style.width=(j.progress*100).toFixed(1)+'%';$('#pmsg').textContent=`${j.status} — ${j.message||''}`;$('#log').textContent=j.log||'';$('#log').scrollTop=1e9;
+ if(j.status!=='a correr'){clearInterval(polling);if(j.status==='erro')toast('Erro: '+j.message,9000);else onDone&&onDone(j)}},1200)}
+
+$('#btnStory').onclick=async()=>{const body={ep:curEp,idea:$('#idea').value,duration:+$('#dur').value,engine:$('#engine').value};
+ if(body.engine==='claude'){const e=await api('/api/story/estimate',{method:'POST',body});if(!e.ok)return toast(e.error);const x=e.estimate;
+  if(!await confirmCost('Gerar roteiro com a Claude',`Modelo <b>${x.model}</b><br>~${x.input_tokens} tokens de entrada, até ~${x.output_tokens_max_est} de saída.<br>Custo estimado: <b>≈ US$ ${x.usd_est}</b>`))return;body.confirm=true}
+ let r=await api('/api/story/generate',{method:'POST',body});
+ if(r.ok&&r.request)return toast(r.message,12000);
+ if(r._status===428){if(!await confirmCost('Substituir roteiro?',`O episódio ${curEp} já tem um roteiro. Queres mesmo substituí-lo por um novo?`))return;body.overwrite=true;r=await api('/api/story/generate',{method:'POST',body})}
+ if(!r.ok)return toast(r.error,7000);runJob(r.job,async()=>{toast('Roteiro pronto');await loadState();await loadEpisode()})};
+
+$('#btnGo').onclick=async()=>{const body={ep:curEp,voice:$('#voiceSel').value,quality:$('#quality').value};
+ if(body.voice==='eleven'){const e=await api('/api/produce/estimate',{method:'POST',body});if(!e.ok)return toast(e.error);const x=e.estimate;
+  const sub=x.subscription?`<br>Créditos na conta: ${x.subscription.used}/${x.subscription.limit} usados (${esc(x.subscription.tier)})`:(x.subscription_error?`<br><span class="warn">${esc(x.subscription_error)}</span>`:'');
+  if(x.chars_to_bill>0){if(!await confirmCost('Narração com a voz Will',`Caracteres a gerar: <b>${x.chars_to_bill}</b> (de ${x.chars_total}; o resto já está em cache)<br>≈ ${x.credits_est} créditos ElevenLabs (~US$ ${x.usd_est} no plano Creator)${sub}<br><span class="muted">${esc(x.note)}</span>`))return}
+  body.confirm=true}
+ const r=await api('/api/produce',{method:'POST',body});if(!r.ok)return toast(r.error,8000);runJob(r.job,()=>{toast('Vídeo pronto!');loadEpisode()})};
+
+$('#btnNar').onclick=async()=>{const f=$('#narFile').files[0];if(!f)return toast('Escolhe primeiro o ficheiro de áudio.');
+ const fd=new FormData();fd.append('file',f);const r=await (await fetch(`/api/episode/${curEp}/narration`,{method:'POST',body:fd})).json();
+ if(!r.ok)return toast(r.error);runJob(r.job,()=>{$('#voiceSel').value='import';toast('Narração dividida pelas falas. Escolhe "Os meus áudios" e carrega em GERAR VÍDEO.',7000)})};
+$('#btnExport').onclick=async()=>{const r=await api('/api/export/'+curEp,{method:'POST'});if(!r.ok)return toast(r.error);
+ $('#exports').innerHTML='<b>Exportado:</b><br>'+Object.values(r.exports).map(x=>`${x.platform}: ${esc(x.video.split(/[\\/]/).slice(-3).join('/'))}${x.warning?' <span class="warn">'+esc(x.warning)+'</span>':''}`).join('<br>')};
+$('#btnCanon').onclick=async()=>{const r=await api('/api/canonize/'+curEp,{method:'POST'});toast(r.changed?'Episódio adicionado à memória da série.':'Já fazia parte da memória.');loadEpisode()};
+
+async function loadHist(){const eps=(await api('/api/episodes')).episodes;$('#histT').innerHTML='<tr><th>#</th><th>Título</th><th>Estado</th><th>Resumo</th><th></th></tr>'+eps.map(e=>`<tr><td>${e.number}</td><td><b>${esc(e.title)}</b></td><td><span class="pill">${esc(e.status)}</span> ${e.canon?'<span class="pill">canónico</span>':''}</td><td class="muted">${esc(e.summary||'')}</td><td>${e.meta&&e.meta.video?`<a style="color:var(--acc)" href="/media/episodes/ep${String(e.number).padStart(2,'0')}/${e.meta.video}" target="_blank">vídeo</a>`:''}</td></tr>`).join('')}
+async function loadChars(){const r=await api('/api/characters');$('#charGrid').innerHTML=r.characters.map(c=>`<div class="ch"><img src="/img/character/${c.id}.png" loading="lazy"><div><b>${esc(c.name)}</b> <span class="pill">${c.age??'?'} anos</span><p>${esc(c.role)}</p><p>${esc(c.personality)}</p><p><i>${esc(c.voice_style)}</i></p><p>${esc(c.backstory)}</p></div></div>`).join('')}
+async function loadLocs(){const r=await api('/api/locations');const t=$('#locTime').value;$('#locGrid').innerHTML=r.locations.map(l=>`<div class="loc"><img src="/img/location/${l.id}.png?time=${t}" loading="lazy"><div><b>${esc(l.name)}</b><br><span class="muted">${esc(l.district)}</span> ${l.secret?'<span class="sec">· secreto</span>':''}</div></div>`).join('')}
+$('#locTime').onchange=loadLocs;
+async function loadMem(){const r=await api('/api/memory');$('#evT').innerHTML='<tr><th>Ep</th><th>Acontecimento</th><th>Local</th></tr>'+(r.events.map(e=>`<tr><td>${e.episode}</td><td>${esc(e.description)}</td><td class="muted">${esc(e.location)}</td></tr>`).join('')||'<tr><td colspan=3 class="muted">Ainda nada. Canoniza um episódio para o guardar na memória.</td></tr>');
+ $('#relT').innerHTML=r.relationships.map(x=>`<tr><td>${x.a} ↔ ${x.b}</td><td>${esc(x.kind)}</td><td>${x.strength}/100</td></tr>`).join('');
+ $('#itT').innerHTML=r.items.map(x=>`<tr><td><b>${esc(x.name)}</b></td><td class="muted">${esc(x.description)}</td></tr>`).join('');
+ const st=r.state;$('#stateBox').innerHTML=`${esc(st.current_status)}<br>Casa: ${esc(st.teo_home||'—')} · Emprego: ${esc(st.teo_job||'—')} · Dinheiro: ${esc(st.teo_money)}`;
+ $('#chBox').innerHTML=r.choices.map(c=>`<p><b>Ep.${c.episode}:</b> ${esc(c.question)}<br>${c.options.map(o=>`<button class="btn" style="margin:3px" onclick="pick(${c.episode},'${esc(o).replace(/'/g,"\\'")}')">${o===c.chosen?'✔ ':''}${esc(o)}</button>`).join('')}</p>`).join('')||'<span class="muted">—</span>'}
+async function pick(ep,o){await api('/api/choice/'+ep,{method:'POST',body:{chosen:o}});loadMem()}
+
+const VS=[['stability','Estabilidade',0,1,.01],['similarity_boost','Similaridade',0,1,.01],['style','Estilo',0,1,.01],['speed','Velocidade',.7,1.2,.01]];
+function buildVoice(){$('#voiceSliders').innerHTML=VS.map(([k,l,a,b,s])=>`<div class="slider"><label>${l}</label><input type="range" id="v_${k}" min="${a}" max="${b}" step="${s}" value="${S.voice[k]}"><span id="v_${k}V">${S.voice[k]}</span></div>`).join('');
+ VS.forEach(([k])=>$('#v_'+k).oninput=e=>$('#v_'+k+'V').textContent=e.target.value)}
+$('#btnSaveVoice').onclick=async()=>{const b={model_id:$('#vModel').value};VS.forEach(([k])=>b[k]=+$('#v_'+k).value);await api('/api/settings/voice',{method:'POST',body:b});toast('Definições da voz guardadas.')};
+$('#btnFindWill').onclick=async()=>{const r=await api('/api/voice/find',{method:'POST'});if(!r.ok)return toast(r.error,8000);
+ $('#willCands').innerHTML=r.candidates.length?r.candidates.map(c=>`<div>${esc(c.name)} · ${esc(c.category)} · <code>${esc(c.voice_id)}</code> <button class="btn" onclick="selWill('${c.voice_id}','${esc(c.name)}')">usar</button></div>`).join(''):`<span class="warn">${esc(r.message)}</span>`;loadState()};
+async function selWill(id,n){await api('/api/voice/select',{method:'POST',body:{voice_id:id,name:n}});loadState();toast('Voz selecionada.')}
+$('#btnSub').onclick=async()=>{const r=await api('/api/voice/subscription');toast(r.ok?`Plano ${r.subscription.tier}: ${r.subscription.used}/${r.subscription.limit} caracteres usados`:r.error,8000)};
+$('#btnTestVoice').onclick=async()=>{const body={text:$('#vText').value,delivery:$('#vDel').value,engine:$('#vEng').value};
+ if(body.engine==='eleven'){if(!await confirmCost('Teste da voz Will',`Gasta cerca de <b>${body.text.length}</b> créditos ElevenLabs (se a frase ainda não estiver em cache).`))return;body.confirm=true}
+ const r=await api('/api/voice/test',{method:'POST',body});if(!r.ok)return toast(r.error,8000);$('#vAud').src=r.url;$('#vAud').play()};
+
+function buildSubs(){const s=S.subtitles,a=S.audio;const set=(id,v,f=x=>x)=>{$(id).value=v;$(id+'V')&&($(id+'V').textContent=f(v))};
+ set('#sSize',s.size);set('#sY',s.y);set('#sMax',s.max_words);$('#sColor').value=s.color;$('#sHi').value=s.highlight;$('#sUp').value=s.uppercase?'1':'0';
+ set('#aMusic',Math.round(a.music_volume*100));set('#aSfx',Math.round(a.sfx_volume*100));set('#aDuck',Math.round(a.duck*100));
+ ['#sSize','#sY','#sMax','#aMusic','#aSfx','#aDuck'].forEach(id=>$(id).oninput=e=>{$(id+'V').textContent=e.target.value;if(id[1]==='s')subPrevDeb()});
+ ['#sColor','#sHi','#sUp'].forEach(id=>$(id).onchange=subPrevDeb)}
+let spT;function subPrevDeb(){clearTimeout(spT);spT=setTimeout(subPrev,350)}
+function subQ(){return `size=${$('#sSize').value}&y=${$('#sY').value}&max_words=${$('#sMax').value}&color=${encodeURIComponent($('#sColor').value)}&highlight=${encodeURIComponent($('#sHi').value)}&uppercase=${$('#sUp').value}`}
+function subPrev(){$('#subPrev').src='/img/subtitles.png?'+subQ()+'&t='+Date.now()}
+$('#btnSaveSubs').onclick=async()=>{await api('/api/settings/subtitles',{method:'POST',body:{size:+$('#sSize').value,y:+$('#sY').value,max_words:+$('#sMax').value,color:$('#sColor').value,highlight:$('#sHi').value,uppercase:$('#sUp').value==='1'}});toast('Legendas guardadas.')};
+$('#btnSaveAudio').onclick=async()=>{await api('/api/settings/audio',{method:'POST',body:{music_volume:$('#aMusic').value/100,sfx_volume:$('#aSfx').value/100,duck:$('#aDuck').value/100}});toast('Áudio guardado.')};
+
+loadState().then(loadEpisode);
+</script>
+</body>
+</html>

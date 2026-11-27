@@ -1,0 +1,181 @@
+{
+  "number": 1,
+  "title": "CHEGUEI A UMA CIDADE ONDE NINGUÉM ME CONHECIA!",
+  "logline": "Teo chega a Valmira com uma chave antiga e descobre que a casa 17 esconde uma fotografia com os seus próprios olhos.",
+  "target_duration": 90,
+  "beats": [
+    {"id": "b01", "location": "rodoviaria", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "wide", "move": "zoom_punch"},
+     "cast": [{"id": "teo", "x": 0.62, "action": "walk_in", "from": "right", "facing": "left", "hold": "suitcase", "expression": "neutral"}],
+     "narration": {"speaker": "teo", "text": "Cheguei a uma cidade onde ninguém me conhecia.", "delivery": "hook", "emphasis": ["ninguém"]},
+     "sfx": ["impact", "bus_leave"], "transition": "cut"},
+
+    {"id": "b02", "location": "rodoviaria", "time": "dawn", "mood": "mystery", "prop": "key",
+     "narration": {"speaker": "teo", "text": "E mesmo assim... alguém tinha me mandado a chave de uma casa.", "delivery": "mystery", "emphasis": ["chave"]},
+     "sfx": ["keys"], "transition": "whip"},
+
+    {"id": "b03", "location": "rodoviaria", "time": "dawn", "mood": "mystery", "prop": "letter",
+     "prop_text": "Rua das Glicínias, 17. Está na hora de você voltar.",
+     "narration": {"speaker": "teo", "text": "A carta não tinha nome. Só um endereço... e uma frase: está na hora de você voltar.", "delivery": "mystery", "emphasis": ["voltar"]},
+     "sfx": ["paper"], "transition": "cut"},
+
+    {"id": "b04", "location": "rodoviaria", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "think", "expression": "suspicious"}],
+     "narration": {"speaker": "teo", "text": "Voltar? Eu nunca tinha pisado aqui.", "delivery": "serious", "emphasis": ["nunca"]},
+     "transition": "cut"},
+
+    {"id": "b05", "location": "avenida_principal", "time": "day", "mood": "neutral",
+     "camera": {"type": "wide", "move": "pan_right"},
+     "cast": [{"id": "bruno", "x": 0.2, "action": "cross_arms", "expression": "suspicious", "facing": "right"},
+              {"id": "teo", "x": 0.55, "action": "walk", "to": "right", "hold": "suitcase", "expression": "neutral"},
+              {"id": "pipo", "x": 0.85, "action": "idle", "expression": "surprised", "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "Na avenida, todo mundo me olhava como se eu fosse um fantasma.", "delivery": "serious", "emphasis": ["fantasma"]},
+     "sfx": ["city"], "transition": "dip"},
+
+    {"id": "b06", "location": "avenida_principal", "time": "day", "mood": "funny",
+     "camera": {"type": "medium", "move": "zoom_punch", "focus": "pipo"},
+     "cast": [{"id": "pipo", "x": 0.5, "action": "jump", "expression": "shocked"}],
+     "narration": {"speaker": "teo", "text": "Um garoto de boné quase caiu da bicicleta.", "delivery": "funny", "emphasis": ["bicicleta"]},
+     "sfx": ["boing"], "transition": "cut"},
+
+    {"id": "b07", "location": "rua_glicinias", "time": "day", "mood": "mystery",
+     "camera": {"type": "wide", "move": "tilt_up"},
+     "cast": [{"id": "teo", "x": 0.42, "action": "walk_in", "from": "left", "hold": "suitcase", "facing": "right"}],
+     "narration": {"speaker": "teo", "text": "Rua das Glicínias. Casas coloridas, flores roxas... e uma casa cinzenta, fechada, no meio de todas.", "delivery": "mystery", "emphasis": ["cinzenta"]},
+     "sfx": ["birds"], "transition": "whip"},
+
+    {"id": "b08", "location": "rua_glicinias", "time": "day", "mood": "suspense", "prop": "house_number", "prop_text": "17",
+     "narration": {"speaker": "teo", "text": "Número dezessete.", "delivery": "suspense", "emphasis": ["dezessete"]},
+     "sfx": ["wind", "sting"], "transition": "cut"},
+
+    {"id": "b09", "location": "rua_glicinias", "time": "day", "mood": "tense",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "hold": "suitcase", "expression": "neutral"},
+              {"id": "ernesto", "x": 0.7, "action": "walk_in", "from": "right", "facing": "left", "expression": "angry"}],
+     "speaker": "ernesto",
+     "narration": {"speaker": "teo", "text": "O dono da rua, seu Ernesto, avisou logo: aquela casa estava fechada há vinte anos.", "delivery": "dialog", "emphasis": ["vinte", "anos"]},
+     "sfx": ["footsteps"], "transition": "cut"},
+
+    {"id": "b10", "location": "rua_glicinias", "time": "day", "mood": "suspense",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "ernesto"},
+     "cast": [{"id": "teo", "x": 0.22, "action": "give", "hold": "key", "facing": "right"},
+              {"id": "ernesto", "x": 0.62, "expression": "shocked", "sweat": true, "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "Até eu mostrar a chave. Ele ficou branco.", "delivery": "suspense", "emphasis": ["branco"]},
+     "sfx": ["sting"], "transition": "cut"},
+
+    {"id": "b11", "location": "rua_glicinias", "time": "day", "mood": "suspense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "ernesto"},
+     "cast": [{"id": "ernesto", "x": 0.5, "action": "shake_head", "expression": "scared", "sweat": true}],
+     "speaker": "ernesto",
+     "narration": {"speaker": "ernesto", "text": "Essa chave não existe mais, ele disse. Eu mesmo joguei ela fora.", "delivery": "dialog", "emphasis": ["joguei", "fora"]},
+     "transition": "cut"},
+
+    {"id": "b12", "location": "rua_glicinias", "time": "day", "mood": "mystery", "prop": "door",
+     "narration": {"speaker": "teo", "text": "Mas a chave entrou. E a porta abriu.", "delivery": "suspense", "emphasis": ["abriu"]},
+     "sfx": ["unlock", "door_creak"], "transition": "cut"},
+
+    {"id": "b13", "location": "casa17_int", "time": "day", "mood": "mystery",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "look_around", "hold": "suitcase", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "Lá dentro, tudo estava coberto de pó. Menos uma coisa.", "delivery": "mystery", "emphasis": ["Menos"]},
+     "sfx": ["room_tone"], "transition": "dip"},
+
+    {"id": "b14", "location": "casa17_int", "time": "day", "mood": "mystery", "prop": "photo", "prop_text": "Valmira, 2006",
+     "narration": {"speaker": "teo", "text": "Uma fotografia. Um homem e um menino... na frente desta casa.", "delivery": "mystery", "emphasis": ["menino"]},
+     "sfx": ["riser"], "transition": "flash"},
+
+    {"id": "b15", "location": "casa17_int", "time": "day", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "shocked"}],
+     "narration": {"speaker": "teo", "text": "E o menino tinha os mesmos olhos que eu.", "delivery": "suspense", "emphasis": ["olhos"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b16", "location": "rua_glicinias", "time": "sunset", "mood": "warm",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.32, "facing": "right", "expression": "surprised"},
+              {"id": "celeste", "x": 0.7, "action": "walk_in", "from": "right", "hold": "cake", "facing": "left", "expression": "happy"}],
+     "narration": {"speaker": "teo", "text": "Aí bateram na porta. Era a vizinha do quinze, dona Celeste, com um bolo de boas-vindas.", "delivery": "funny", "emphasis": ["bolo"]},
+     "sfx": ["knock"], "transition": "dip"},
+
+    {"id": "b17", "location": "rua_glicinias", "time": "sunset", "mood": "warm",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.32, "facing": "right", "hold": "cake", "expression": "neutral"},
+              {"id": "celeste", "x": 0.68, "facing": "left", "expression": "happy", "expression_to": "thinking", "at": 0.45}],
+     "speaker": "celeste",
+     "narration": {"speaker": "celeste", "text": "Ela me olhou bem e disse: engraçado... você é a cara de alguém que morou aqui.", "delivery": "dialog", "emphasis": ["cara"]},
+     "transition": "cut"},
+
+    {"id": "b18", "location": "rua_glicinias", "time": "sunset", "mood": "mystery",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "smug", "look": [0.6, 0]}],
+     "narration": {"speaker": "teo", "text": "Eu sorri. Não perguntei quem. Ainda não.", "delivery": "serious", "emphasis": ["Ainda"]},
+     "transition": "cut"},
+
+    {"id": "b19", "location": "rua_glicinias", "time": "night", "mood": "suspense",
+     "camera": {"type": "wide", "move": "slow_zoom"},
+     "cast": [{"id": "chapeu", "x": 0.12, "facing": "right"}],
+     "narration": {"speaker": "teo", "text": "Naquela noite, debaixo do poste, alguém observava a minha janela.", "delivery": "suspense", "emphasis": ["observava"]},
+     "sfx": ["wind", "owl"], "transition": "dip"},
+
+    {"id": "b20", "location": "rua_glicinias", "time": "night", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "chapeu"},
+     "cast": [{"id": "chapeu", "x": 0.5, "facing": "front"}],
+     "narration": {"speaker": "teo", "text": "Um homem de chapéu cinzento.", "delivery": "suspense", "emphasis": ["chapéu", "cinzento"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b21", "location": "casa17_int", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "medium", "move": "pan_left", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "look_around", "expression": "tired"}],
+     "narration": {"speaker": "teo", "text": "Quando acordei, tinha um bilhete embaixo da porta.", "delivery": "mystery", "emphasis": ["bilhete"]},
+     "sfx": ["paper"], "transition": "dip"},
+
+    {"id": "b22", "location": "casa17_int", "time": "dawn", "mood": "suspense", "prop": "note", "prop_text": "Bem-vindo de volta, Teo.",
+     "narration": {"speaker": "teo", "text": "Bem-vindo de volta, Teo.", "delivery": "suspense", "emphasis": ["volta"]},
+     "sfx": ["sting"], "transition": "flash"},
+
+    {"id": "b23", "location": "casa17_int", "time": "dawn", "mood": "mystery",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined", "hold": "note"}],
+     "narration": {"speaker": "teo", "text": "Ninguém me conhecia nesta cidade. Mas, pelo visto... a cidade me conhecia.", "delivery": "serious", "emphasis": ["cidade"]},
+     "sfx": ["riser"], "transition": "cut", "end_hold": 2.4}
+  ],
+  "music": [
+    {"from": "b01", "track": "mystery"},
+    {"from": "b05", "track": "city"},
+    {"from": "b07", "track": "mystery"},
+    {"from": "b09", "track": "tension"},
+    {"from": "b16", "track": "warm"},
+    {"from": "b19", "track": "tension"},
+    {"from": "b21", "track": "mystery"}
+  ],
+  "end_card": {"text": "CONTINUA…", "sub": "Quem é o homem do chapéu?"},
+  "continuity": {
+    "summary": "Teo chegou a Valmira guiado por uma carta anónima e uma chave antiga. O senhorio Ernesto disse que a casa 17 está fechada há vinte anos e que ele próprio deitou a chave fora — mas a chave abriu a porta. Dentro, Teo encontrou uma fotografia de 2006 de um homem e de um menino com os olhos dele. A vizinha Dona Celeste trouxe um bolo e disse que ele é parecido com alguém que morou ali. À noite, um homem de chapéu cinzento observou a casa. De manhã, apareceu um bilhete: 'Bem-vindo de volta, Teo.'",
+    "events": [
+      {"description": "Teo chegou a Valmira com uma mala, uma carta anónima e uma chave antiga.", "characters": ["teo"], "location": "rodoviaria", "importance": 3},
+      {"description": "O Sr. Ernesto disse que a casa 17 está fechada há 20 anos e que deitou a chave fora.", "characters": ["ernesto", "teo"], "location": "rua_glicinias", "importance": 3},
+      {"description": "A chave abriu a casa 17. Teo encontrou uma fotografia de 2006: um homem e um menino com os olhos do Teo.", "characters": ["teo"], "location": "casa17_int", "importance": 3},
+      {"description": "A Dona Celeste levou bolo e disse que Teo é a cara de alguém que morou ali.", "characters": ["celeste", "teo"], "location": "rua_glicinias", "importance": 2},
+      {"description": "O Homem do Chapéu Cinzento observou a janela do Teo à noite.", "characters": ["chapeu", "teo"], "location": "rua_glicinias", "importance": 3},
+      {"description": "Apareceu um bilhete por baixo da porta: 'Bem-vindo de volta, Teo.'", "characters": ["teo"], "location": "casa17_int", "importance": 3}
+    ],
+    "relationships": [
+      {"a": "teo", "b": "celeste", "kind": "vizinhos", "strength": 55, "notes": "Ela trouxe bolo e acha que o conhece."},
+      {"a": "teo", "b": "ernesto", "kind": "senhorio desconfiado", "strength": 25, "notes": "Ficou assustado com a chave."},
+      {"a": "teo", "b": "chapeu", "kind": "observado por", "strength": 0, "notes": "O homem vigia a casa 17."},
+      {"a": "teo", "b": "pipo", "kind": "conhecidos", "strength": 15, "notes": "O Pipo quase caiu da bicicleta ao vê-lo."}
+    ],
+    "items": [
+      {"id": "foto_2006", "name": "Fotografia de 2006", "owner": "teo", "status": "com o Teo", "description": "Um homem e um menino em frente à casa 17. O menino tem os olhos do Teo."},
+      {"id": "bilhete_volta", "name": "Bilhete 'Bem-vindo de volta, Teo'", "owner": "teo", "status": "com o Teo", "description": "Deixado por baixo da porta na primeira noite."}
+    ],
+    "state": {"teo_home": "Rua das Glicínias, 17", "current_status": "Teo mudou-se para a casa 17. Tem uma fotografia misteriosa e um bilhete anónimo. Ainda não tem emprego."},
+    "choice": {"question": "O que o Teo deve fazer no próximo episódio?", "options": ["Seguir o homem do chapéu", "Perguntar à Dona Celeste quem morava no 17", "Procurar emprego na cidade"]}
+  },
+  "publish": {
+    "title": "CHEGUEI A UMA CIDADE ONDE NINGUÉM ME CONHECIA! 🏙️🔑 | Cartoon City Stories Ep.1",
+    "description": "Teo chega a Valmira com uma chave antiga e uma carta sem remetente. A casa 17 está fechada há 20 anos… mas a chave abre a porta. E lá dentro há uma foto que não devia existir. Episódio 1 de Cartoon City Stories. Comenta: o que o Teo deve fazer a seguir?",
+    "hashtags": ["#cartooncitystories", "#animação", "#historias", "#misterio", "#storytime", "#desenhoanimado", "#serie", "#fyp", "#shorts"]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "number": 3,
+  "title": "SEGUI O HOMEM DO CHAPÉU… E DESCOBRI UM TÚNEL SECRETO!",
+  "logline": "Teo fala com o Homem do Chapéu, segue-o até à Torre do Relógio, encontra um túnel com o seu nome gravado e é apanhado pelo Agente Matias, que lhe revela que esteve desaparecido durante vinte anos.",
+  "target_duration": 100,
+  "beats": [
+    {"id": "b01", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "O homem que vigiava a minha casa estava a três passos de mim.", "delivery": "hook", "emphasis": ["três", "passos"]},
+     "sfx": ["impact"], "transition": "cut"},
+
+    {"id": "b02", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "action": "walk_in", "from": "left", "expression": "determined"},
+              {"id": "chapeu", "x": 0.72, "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "Então fiz o que ninguém nesta cidade tem coragem de fazer. Fui falar com ele.", "delivery": "serious", "emphasis": ["coragem"]},
+     "sfx": ["footsteps"], "transition": "cut"},
+
+    {"id": "b03", "location": "cafe_lua", "time": "night", "mood": "mystery",
+     "camera": {"type": "close", "move": "push_in", "focus": "chapeu"},
+     "cast": [{"id": "chapeu", "x": 0.5, "facing": "front"}],
+     "narration": {"speaker": "teo", "text": "Ele não disse uma palavra. Só colocou alguma coisa em cima do balcão.", "delivery": "mystery", "emphasis": ["balcão"]},
+     "sfx": ["keys"], "transition": "cut"},
+
+    {"id": "b04", "location": "cafe_lua", "time": "night", "mood": "mystery", "prop": "clock",
+     "narration": {"speaker": "teo", "text": "Um relógio de bolso. Parado nas três horas.", "delivery": "mystery", "emphasis": ["três"]},
+     "sfx": ["clock_tick"], "transition": "flash"},
+
+    {"id": "b05", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "wide", "move": "pan_right"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "shocked"},
+              {"id": "chapeu", "x": 0.68, "action": "walk_out", "to": "right", "delay": 0.4}],
+     "narration": {"speaker": "teo", "text": "Quando eu levantei os olhos, ele já estava saindo.", "delivery": "suspense", "emphasis": ["saindo"]},
+     "sfx": ["door_creak"], "transition": "cut"},
+
+    {"id": "b06", "location": "cafe_lua", "time": "night", "mood": "tense",
+     "camera": {"type": "medium", "move": "zoom_punch", "focus": "nina"},
+     "cast": [{"id": "nina", "x": 0.5, "action": "point", "expression": "scared"}],
+     "speaker": "nina",
+     "narration": {"speaker": "nina", "text": "A Nina gritou do balcão: Teo, não vai atrás dele!", "delivery": "dialog", "emphasis": ["não"]},
+     "transition": "cut"},
+
+    {"id": "b07", "location": "cafe_lua", "time": "night", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Eu fui.", "delivery": "serious", "emphasis": ["fui"]},
+     "sfx": ["low_sting"], "transition": "whip"},
+
+    {"id": "b08", "location": "praca_central", "time": "night", "mood": "suspense",
+     "camera": {"type": "wide", "move": "pan_left"},
+     "cast": [{"id": "teo", "x": 0.45, "action": "run_in", "from": "right", "facing": "left", "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Segui o homem pelas ruas vazias até a Praça Central.", "delivery": "suspense", "emphasis": ["Praça"]},
+     "sfx": ["footsteps", "wind"], "transition": "dip"},
+
+    {"id": "b09", "location": "praca_central", "time": "night", "mood": "mystery",
+     "camera": {"type": "wide", "move": "tilt_up"},
+     "cast": [{"id": "teo", "x": 0.24, "facing": "right", "expression": "surprised", "look": [0.6, -1.0]}],
+     "narration": {"speaker": "teo", "text": "O relógio da torre também estava parado nas três. Igual ao que ele me deu.", "delivery": "mystery", "emphasis": ["três"]},
+     "sfx": ["clock_tick"], "transition": "cut"},
+
+    {"id": "b10", "location": "praca_central", "time": "night", "mood": "suspense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "chapeu"},
+     "cast": [{"id": "chapeu", "x": 0.5, "action": "walk_out", "to": "left", "delay": 0.8}],
+     "narration": {"speaker": "teo", "text": "Ele entrou na sombra da torre... e simplesmente desapareceu.", "delivery": "suspense", "emphasis": ["desapareceu"]},
+     "sfx": ["wind"], "transition": "cut"},
+
+    {"id": "b11", "location": "praca_central", "time": "night", "mood": "mystery",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "look_around", "expression": "scared"}],
+     "narration": {"speaker": "teo", "text": "Não tinha ninguém. Só uma porta pequena, escondida na base da torre.", "delivery": "mystery", "emphasis": ["porta"]},
+     "sfx": ["owl"], "transition": "cut"},
+
+    {"id": "b12", "location": "praca_central", "time": "night", "mood": "suspense", "prop": "door",
+     "narration": {"speaker": "teo", "text": "E ela estava destrancada.", "delivery": "suspense", "emphasis": ["destrancada"]},
+     "sfx": ["unlock", "door_creak"], "transition": "dip"},
+
+    {"id": "b13", "location": "tunel_relogio", "time": "night", "mood": "mystery",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "walk_in", "from": "left", "hold": "flashlight", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "Lá embaixo, tinha um túnel que não aparece em nenhum mapa da cidade.", "delivery": "mystery", "emphasis": ["túnel"]},
+     "sfx": ["room_tone"], "transition": "cut"},
+
+    {"id": "b14", "location": "tunel_relogio", "time": "night", "mood": "mystery",
+     "camera": {"type": "medium", "move": "pan_right", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "look_around", "hold": "flashlight", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "Nas paredes, alguém tinha riscado nomes e datas. Dezenas deles.", "delivery": "mystery", "emphasis": ["nomes"]},
+     "sfx": ["wind"], "transition": "cut"},
+
+    {"id": "b15", "location": "tunel_relogio", "time": "night", "mood": "suspense", "prop": "note", "prop_text": "TEO — 2006",
+     "narration": {"speaker": "teo", "text": "E, entre eles, o meu nome. Com o mesmo ano da fotografia.", "delivery": "suspense", "emphasis": ["nome"]},
+     "sfx": ["sting"], "transition": "flash"},
+
+    {"id": "b16", "location": "tunel_relogio", "time": "night", "mood": "sad",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "sad"}],
+     "narration": {"speaker": "teo", "text": "Em dois mil e seis, eu tinha sete anos. A idade em que as minhas lembranças começam.", "delivery": "serious", "emphasis": ["lembranças"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b17", "location": "tunel_relogio", "time": "night", "mood": "suspense",
+     "camera": {"type": "wide", "move": "zoom_punch"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "shocked"},
+              {"id": "matias", "x": 0.72, "action": "walk_in", "from": "right", "facing": "left", "hold": "flashlight", "expression": "suspicious"}],
+     "narration": {"speaker": "teo", "text": "Foi aí que uma lanterna acendeu atrás de mim.", "delivery": "suspense", "emphasis": ["lanterna"]},
+     "sfx": ["sting", "footsteps"], "transition": "cut"},
+
+    {"id": "b18", "location": "tunel_relogio", "time": "night", "mood": "tense",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "worried"},
+              {"id": "matias", "x": 0.7, "facing": "left", "hold": "flashlight", "expression": "neutral"}],
+     "speaker": "matias",
+     "narration": {"speaker": "teo", "text": "Era um policial. Agente Matias. E ele não parecia nem um pouco surpreso.", "delivery": "dialog", "emphasis": ["surpreso"]},
+     "transition": "cut"},
+
+    {"id": "b19", "location": "tunel_relogio", "time": "night", "mood": "tense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "action": "nod", "expression": "thinking"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "Ele disse: eu sabia que, cedo ou tarde, você ia achar este lugar.", "delivery": "dialog", "emphasis": ["achar"]},
+     "transition": "cut"},
+
+    {"id": "b20", "location": "tunel_relogio", "time": "night", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "action": "point", "expression": "suspicious"}],
+     "speaker": "matias",
+     "narration": {"speaker": "teo", "text": "Depois apontou a lanterna pro meu rosto e perguntou:", "delivery": "suspense", "emphasis": ["lanterna"]},
+     "transition": "cut"},
+
+    {"id": "b21", "location": "tunel_relogio", "time": "night", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "matias"},
+     "cast": [{"id": "matias", "x": 0.5, "expression": "determined"}],
+     "speaker": "matias",
+     "narration": {"speaker": "matias", "text": "Teo Vargas... você sabe que está desaparecido há vinte anos?", "delivery": "suspense", "emphasis": ["desaparecido"]},
+     "sfx": ["low_sting"], "transition": "flash"},
+
+    {"id": "b22", "location": "tunel_relogio", "time": "night", "mood": "mystery",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "shocked", "expression_to": "determined", "at": 0.6}],
+     "narration": {"speaker": "teo", "text": "Eu não sabia. Mas, pelo visto, a cidade inteira sabia.", "delivery": "serious", "emphasis": ["cidade", "inteira"]},
+     "sfx": ["riser"], "transition": "cut", "end_hold": 2.4}
+  ],
+  "music": [
+    {"from": "b01", "track": "tension"},
+    {"from": "b04", "track": "mystery"},
+    {"from": "b05", "track": "tension"},
+    {"from": "b13", "track": "mystery"},
+    {"from": "b16", "track": "sad"},
+    {"from": "b17", "track": "tension"}
+  ],
+  "end_card": {"text": "CONTINUA…", "sub": "Em quem o Teo deve confiar?"},
+  "continuity": {
+    "summary": "No Café Lua, Teo foi falar com o Homem do Chapéu Cinzento. O homem não disse nada: deixou-lhe um relógio de bolso parado nas três horas e saiu. Apesar de a Nina lhe gritar para não ir, Teo seguiu-o até à Praça Central, onde a Torre do Relógio também está parada nas três. O homem desapareceu junto à torre, e Teo encontrou uma porta destrancada que dava para um túnel secreto. Nas paredes havia nomes e datas riscados, entre eles 'TEO — 2006', o ano da fotografia e a idade em que as memórias do Teo começam. O Agente Matias apanhou-o no túnel, disse que sabia que ele acabaria por encontrar o lugar e revelou que Teo Vargas está dado como desaparecido há vinte anos.",
+    "events": [
+      {"description": "O Homem do Chapéu deu ao Teo um relógio de bolso parado nas três horas, sem dizer uma palavra.", "characters": ["chapeu", "teo"], "location": "cafe_lua", "importance": 3},
+      {"description": "A Nina gritou ao Teo para não seguir o homem; ele foi na mesma.", "characters": ["nina", "teo"], "location": "cafe_lua", "importance": 1},
+      {"description": "O homem desapareceu junto à Torre do Relógio, também parada nas três. Havia uma porta secreta destrancada na base da torre.", "characters": ["chapeu", "teo"], "location": "praca_central", "importance": 3},
+      {"description": "No túnel debaixo da torre, Teo encontrou nomes e datas riscados nas paredes, incluindo 'TEO — 2006'.", "characters": ["teo"], "location": "tunel_relogio", "importance": 3},
+      {"description": "O Agente Matias apanhou o Teo no túnel e revelou que Teo Vargas está dado como desaparecido há vinte anos.", "characters": ["matias", "teo"], "location": "tunel_relogio", "importance": 3}
+    ],
+    "relationships": [
+      {"a": "teo", "b": "matias", "kind": "polícia que conhece o caso", "strength": 30, "notes": "Esperava que o Teo encontrasse o túnel. Sabe mais do que diz."},
+      {"a": "teo", "b": "chapeu", "kind": "guia misterioso", "strength": 10, "notes": "Deu-lhe o relógio parado nas três e levou-o até à torre."},
+      {"a": "teo", "b": "nina", "kind": "colegas de trabalho", "strength": 55, "notes": "Preocupou-se com ele."}
+    ],
+    "items": [
+      {"id": "relogio_bolso", "name": "Relógio de bolso parado nas 3h", "owner": "teo", "status": "com o Teo", "description": "Dado pelo Homem do Chapéu no Café Lua. Parado à mesma hora que a Torre do Relógio."}
+    ],
+    "state": {"current_status": "Teo descobriu o túnel secreto debaixo da Torre do Relógio, com o seu nome riscado na parede, e o Agente Matias acabou de lhe dizer que está desaparecido há vinte anos."},
+    "choice": {"question": "Em quem o Teo deve confiar?", "options": ["No Agente Matias", "No Homem do Chapéu", "Em ninguém — investigar sozinho"]}
+  },
+  "publish": {
+    "title": "SEGUI O HOMEM DO CHAPÉU… E DESCOBRI UM TÚNEL SECRETO! | Cartoon City Stories Ep.3",
+    "description": "O homem de chapéu deixou-me um relógio parado nas três… e levou-me até um túnel debaixo da torre, com o meu nome gravado na parede. Até que um policial me disse que eu estou desaparecido há vinte anos. Episódio 3 de Cartoon City Stories. Comenta: em quem o Teo deve confiar?",
+    "hashtags": ["#cartooncitystories", "#animação", "#historias", "#misterio", "#storytime", "#desenhoanimado", "#serie", "#fyp", "#shorts"]
+  }
+}
