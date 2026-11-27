@@ -1,0 +1,188 @@
+{
+  "number": 5,
+  "title": "A ENFERMEIRA ME ESCONDEU POR 20 ANOS… E AGORA EU SEI PORQUÊ!",
+  "logline": "A Dra. Helena conta ao Teo a noite de 2006 em que o pai dele lhe entregou o filho para o esconder. O relógio de bolso do Homem do Chapéu era do pai do Teo.",
+  "target_duration": 100,
+  "beats": [
+    {"id": "b01", "location": "hospital", "time": "day", "mood": "mystery",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Voltei ao hospital sozinho, como ela pediu. Bom... quase sozinho.", "delivery": "hook", "emphasis": ["quase"]},
+     "sfx": ["impact"], "transition": "cut"},
+
+    {"id": "b02", "location": "hospital", "time": "day", "mood": "funny",
+     "camera": {"type": "wide", "move": "pan_right"},
+     "cast": [{"id": "teo", "x": 0.35, "facing": "right", "expression": "smug"},
+              {"id": "nina", "x": 0.86, "action": "look_around", "expression": "suspicious", "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "A Nina insistiu em vir. E achava que estava muito bem escondida atrás de um arbusto.", "delivery": "funny", "emphasis": ["escondida"]},
+     "sfx": ["pop"], "transition": "cut"},
+
+    {"id": "b03", "location": "hospital", "time": "day", "mood": "tense",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right"},
+              {"id": "helena", "x": 0.7, "action": "walk_in", "from": "right", "facing": "left", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "A Doutora Helena não quis conversar ali dentro.", "delivery": "serious", "emphasis": ["dentro"]},
+     "sfx": ["footsteps"], "transition": "cut"},
+
+    {"id": "b04", "location": "parque_ipes", "time": "day", "mood": "mystery",
+     "camera": {"type": "wide", "move": "push_in"},
+     "cast": [{"id": "helena", "x": 0.4, "action": "walk_in", "from": "left", "facing": "right", "expression": "worried"},
+              {"id": "teo", "x": 0.65, "action": "walk_in", "from": "left", "facing": "left"}],
+     "narration": {"speaker": "teo", "text": "Me levou até o Parque dos Ipês. Disse que ali as paredes não têm ouvidos.", "delivery": "mystery", "emphasis": ["ouvidos"]},
+     "sfx": ["birds"], "transition": "dip"},
+
+    {"id": "b05", "location": "parque_ipes", "time": "day", "mood": "sad",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "sad", "action": "sigh"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Ela respirou fundo e começou: em dois mil e seis, eu morava aqui em Valmira.", "delivery": "dialog", "emphasis": ["Valmira"]},
+     "transition": "cut"},
+
+    {"id": "b06", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "worried"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Numa noite de chuva, um homem bateu na minha porta. Com um menino no colo.", "delivery": "dialog", "emphasis": ["menino"]},
+     "sfx": ["rain"], "transition": "cut"},
+
+    {"id": "b07", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "shocked"}],
+     "narration": {"speaker": "teo", "text": "O menino era eu.", "delivery": "suspense", "emphasis": ["eu"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b08", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "close", "move": "zoom_punch", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "scared"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "O homem era o seu pai. Ele implorou: leva o meu filho pra longe. Eles estão vindo.", "delivery": "suspense", "emphasis": ["Eles"]},
+     "sfx": ["sting"], "transition": "cut"},
+
+    {"id": "b09", "location": "parque_ipes", "time": "day", "mood": "tense",
+     "camera": {"type": "medium", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "think", "expression": "thinking"}],
+     "narration": {"speaker": "teo", "text": "Eles quem? Ela não sabia. Ou não quis dizer.", "delivery": "serious", "emphasis": ["quem"]},
+     "transition": "cut"},
+
+    {"id": "b10", "location": "parque_ipes", "time": "day", "mood": "sad",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "sad"},
+              {"id": "helena", "x": 0.7, "facing": "left", "expression": "sad"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Ela me levou pra um orfanato bem longe daqui. E inventou a história da estrada.", "delivery": "dialog", "emphasis": ["inventou"]},
+     "transition": "cut"},
+
+    {"id": "b11", "location": "parque_ipes", "time": "day", "mood": "sad",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "sad", "tear": true}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "E disse: eu fiquei perto de você esse tempo todo. Pra ter certeza de que estava bem.", "delivery": "dialog", "emphasis": ["perto"]},
+     "transition": "cut"},
+
+    {"id": "b12", "location": "parque_ipes", "time": "day", "mood": "sad",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "sad"}],
+     "narration": {"speaker": "teo", "text": "Vinte anos. E ninguém nunca me contou nada.", "delivery": "serious", "emphasis": ["ninguém"]},
+     "transition": "cut"},
+
+    {"id": "b13", "location": "parque_ipes", "time": "day", "mood": "tense",
+     "camera": {"type": "medium", "move": "pan_left", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "action": "cross_arms", "expression": "suspicious"}],
+     "narration": {"speaker": "teo", "text": "Perguntei por que ela me chamou de volta logo agora.", "delivery": "serious", "emphasis": ["agora"]},
+     "transition": "cut"},
+
+    {"id": "b14", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "action": "look_around", "expression": "worried"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Porque alguém entrou na casa dezessete. Semanas antes de você chegar.", "delivery": "suspense", "emphasis": ["antes"]},
+     "sfx": ["low_sting"], "transition": "cut"},
+
+    {"id": "b15", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "surprised"}],
+     "narration": {"speaker": "teo", "text": "Ou seja: a minha chave não era a única.", "delivery": "suspense", "emphasis": ["única"]},
+     "transition": "cut"},
+
+    {"id": "b16", "location": "parque_ipes", "time": "day", "mood": "mystery", "prop": "clock",
+     "narration": {"speaker": "teo", "text": "Aí eu mostrei o relógio de bolso que o homem do chapéu me deu.", "delivery": "mystery", "emphasis": ["relógio"]},
+     "sfx": ["clock_tick"], "transition": "flash"},
+
+    {"id": "b17", "location": "parque_ipes", "time": "day", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "zoom_punch", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "shocked"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Ela ficou branca. Esse relógio era do seu pai.", "delivery": "suspense", "emphasis": ["pai"]},
+     "sfx": ["sting"], "transition": "cut"},
+
+    {"id": "b18", "location": "parque_ipes", "time": "day", "mood": "sad",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "helena"},
+     "cast": [{"id": "helena", "x": 0.5, "expression": "worried"}],
+     "speaker": "helena",
+     "narration": {"speaker": "helena", "text": "Ele nunca saía sem ele. Nem na noite em que desapareceu.", "delivery": "dialog", "emphasis": ["noite"]},
+     "transition": "cut"},
+
+    {"id": "b19", "location": "parque_ipes", "time": "sunset", "mood": "mystery",
+     "camera": {"type": "two_shot", "move": "push_in"},
+     "cast": [{"id": "teo", "x": 0.3, "facing": "right", "expression": "thinking"},
+              {"id": "helena", "x": 0.7, "facing": "left", "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "Então, das duas, uma.", "delivery": "serious", "emphasis": ["uma"]},
+     "transition": "cut"},
+
+    {"id": "b20", "location": "parque_ipes", "time": "sunset", "mood": "suspense",
+     "camera": {"type": "extreme_close", "move": "slow_zoom", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "determined"}],
+     "narration": {"speaker": "teo", "text": "Ou o meu pai está vivo...", "delivery": "suspense", "emphasis": ["vivo"]},
+     "sfx": ["heartbeat"], "transition": "cut"},
+
+    {"id": "b21", "location": "parque_ipes", "time": "sunset", "mood": "suspense",
+     "camera": {"type": "close", "move": "push_in", "focus": "teo"},
+     "cast": [{"id": "teo", "x": 0.5, "expression": "worried"}],
+     "narration": {"speaker": "teo", "text": "Ou alguém tirou esse relógio de um homem que nunca mais voltou.", "delivery": "suspense", "emphasis": ["nunca"]},
+     "sfx": ["low_sting"], "transition": "dip"},
+
+    {"id": "b22", "location": "parque_ipes", "time": "sunset", "mood": "suspense",
+     "camera": {"type": "close", "move": "slow_zoom", "focus": "chapeu"},
+     "cast": [{"id": "chapeu", "x": 0.5, "facing": "front"}],
+     "narration": {"speaker": "teo", "text": "E do outro lado do parque, o homem do chapéu estava olhando pra gente.", "delivery": "suspense", "emphasis": ["chapéu"]},
+     "sfx": ["riser"], "transition": "flash", "end_hold": 2.4}
+  ],
+  "music": [
+    {"from": "b01", "track": "mystery"},
+    {"from": "b02", "track": "funny"},
+    {"from": "b03", "track": "tension"},
+    {"from": "b04", "track": "mystery"},
+    {"from": "b05", "track": "sad"},
+    {"from": "b08", "track": "tension"},
+    {"from": "b10", "track": "sad"},
+    {"from": "b14", "track": "tension"},
+    {"from": "b19", "track": "mystery"},
+    {"from": "b20", "track": "tension"}
+  ],
+  "end_card": {"text": "CONTINUA…", "sub": "O pai do Teo está vivo?"},
+  "continuity": {
+    "summary": "Teo voltou ao hospital 'sozinho', mas a Nina seguiu-o escondida. A Dra. Helena levou-o ao Parque dos Ipês e contou a verdade: em 2006, numa noite de chuva, o pai do Teo bateu-lhe à porta com o filho ao colo e implorou que o levasse para longe porque 'eles estão a vir'. Helena levou-o para um orfanato distante, inventou a história de o terem encontrado numa estrada e ficou perto dele durante vinte anos. Chamou-o de volta porque alguém entrou na casa 17 semanas antes de ele chegar — a chave do Teo não era a única. Ao ver o relógio de bolso do Homem do Chapéu, Helena reconheceu-o: era do pai do Teo, que nunca saía sem ele. No fim, o Homem do Chapéu observava-os do outro lado do parque.",
+    "events": [
+      {"description": "A Nina seguiu o Teo às escondidas até ao hospital.", "characters": ["nina", "teo"], "location": "hospital", "importance": 1},
+      {"description": "A Helena contou que, em 2006, o pai do Teo lhe entregou o filho numa noite de chuva e implorou que o levasse para longe porque 'eles estão a vir'.", "characters": ["helena", "teo"], "location": "parque_ipes", "importance": 3},
+      {"description": "A Helena levou o Teo para um orfanato distante e inventou a história da estrada; ficou perto dele durante vinte anos.", "characters": ["helena", "teo"], "location": "parque_ipes", "importance": 3},
+      {"description": "Alguém entrou na casa 17 semanas antes de o Teo chegar: a chave dele não era a única.", "characters": ["helena", "teo"], "location": "parque_ipes", "importance": 3},
+      {"description": "O relógio de bolso dado pelo Homem do Chapéu era do pai do Teo, que nunca saía sem ele.", "characters": ["helena", "teo", "chapeu"], "location": "parque_ipes", "importance": 3},
+      {"description": "O Homem do Chapéu observou o Teo e a Helena do outro lado do Parque dos Ipês.", "characters": ["chapeu", "teo", "helena"], "location": "parque_ipes", "importance": 2}
+    ],
+    "relationships": [
+      {"a": "teo", "b": "helena", "kind": "protetora / quem o escondeu", "strength": 70, "notes": "Salvou-o em 2006 e ficou perto dele vinte anos."},
+      {"a": "teo", "b": "nina", "kind": "amigos", "strength": 62, "notes": "Seguiu-o para o proteger, mesmo sem ser convidada."}
+    ],
+    "items": [
+      {"id": "relogio_bolso", "name": "Relógio de bolso do pai do Teo", "owner": "teo", "status": "com o Teo", "description": "Dado pelo Homem do Chapéu. Pertencia ao pai do Teo, que nunca saía sem ele. Parado nas 3h."}
+    ],
+    "state": {"current_status": "O Teo sabe que o pai o entregou à Helena em 2006 para o esconder de 'eles'. O relógio do Homem do Chapéu era do pai. O homem está a observá-los no parque."},
+    "choice": {"question": "O que o Teo deve fazer agora?", "options": ["Correr atrás do homem do chapéu", "Ficar e proteger a Helena", "Ligar para o Agente Matias"]}
+  },
+  "publish": {
+    "title": "A ENFERMEIRA ME ESCONDEU POR 20 ANOS… E AGORA EU SEI PORQUÊ! | Cartoon City Stories Ep.5",
+    "description": "Numa noite de chuva em 2006, o meu pai entregou-me a uma enfermeira e implorou: leva-o para longe, eles estão a vir. E o relógio que o homem do chapéu me deu… era dele. Episódio 5 de Cartoon City Stories. Comenta: o pai do Teo está vivo?",
+    "hashtags": ["#cartooncitystories", "#animação", "#historias", "#misterio", "#storytime", "#desenhoanimado", "#serie", "#fyp", "#shorts"]
+  }
+}
