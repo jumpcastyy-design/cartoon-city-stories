@@ -811,8 +811,7 @@ class Painter:
         for wx in (x - 260, x + 260):
             toon(ctx, lambda wx=wx: ctx.arc(wx, base - 40, 64, 0, TAU), "#2d3436", LW)
             toon(ctx, lambda wx=wx: ctx.arc(wx, base - 40, 28, 0, TAU), "#b2bec3", LW * 0.6, shadow=0)
-        from .props import _city
-        plain_text(ctx, e.get("text") or _city().upper(), x, base - 120, 40, "#ffffff")
+        plain_text(ctx, e.get("text", "VALMIRA"), x, base - 120, 40, "#ffffff")
 
     def el_car(self, e):
         ctx = self.ctx

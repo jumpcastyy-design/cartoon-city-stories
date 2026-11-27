@@ -8,10 +8,7 @@ import cairo
 from flask import Flask, abort, jsonify, request, send_file, send_from_directory
 
 from ccs import db, pipeline
-import json
-import time
-
-from ccs.config import DATA, PREVIEWS_DIR, ROOT, WORLD_FILE, env
+from ccs.config import DATA, PREVIEWS_DIR, ROOT, env
 from ccs.story import memory
 from ccs.story.generator import ClaudeGenerator, finalize, get_generator
 
@@ -57,25 +54,7 @@ def state():
               will={"voice_id": env("ELEVENLABS_VOICE_ID") or st.get("will_voice_id"),
                     "name": st.get("will_voice_name")},
               voice=voice_settings(), subtitles=subs, audio=audio,
-              next_episode=(max([e["number"] for e in db.episodes()] or [0]) + 1),
-              project=bool(WORLD_FILE), series_title=st.get("series_title"))
-
-
-@app.post("/api/world/reload")
-def world_reload():
-    """Modo projeto: volta a ler world.json e episodios/*.json (roteiros escritos pelo Claude no chat)."""
-    if not WORLD_FILE:
-        return ok(imported=[])
-    return ok(imported=memory.seed_world())
-
-
-def _save_request(n, idea, dur):
-    f = WORLD_FILE.parent / "pedidos.json"
-    reqs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    reqs = [r for r in reqs if not (r.get("episode") == n and r.get("status") == "à espera")]
-    reqs.append({"episode": n, "idea": idea, "duration": dur, "status": "à espera",
-                 "created": time.strftime("%Y-%m-%d %H:%M")})
-    f.write_text(json.dumps(reqs, ensure_ascii=False, indent=2), encoding="utf-8")
+              next_episode=(max([e["number"] for e in db.episodes()] or [0]) + 1))
 
 
 @app.get("/api/episodes")
@@ -118,14 +97,6 @@ def story_estimate():
 def story_generate():
     j = request.json
     n, idea, dur, eng = int(j["ep"]), j.get("idea", ""), int(j.get("duration", 75)), j.get("engine", "offline")
-    if WORLD_FILE and eng != "claude":
-        cur = db.episode(n)
-        if cur and (cur.get("canon") or cur.get("video_path")):
-            return err(f"O episódio {n} já foi produzido. Escolhe o próximo episódio.", 409)
-        _save_request(n, idea, dur)
-        return ok(request=True, message=f"Pedido do episódio {n} guardado. Diz no chat ao Claude: "
-                                        f"\"escreve os pedidos da Fábrica de Ideias\". Quando ele terminar, "
-                                        f"recarrega esta página e o roteiro aparece.")
     if eng == "claude" and not j.get("confirm"):
         return err("Confirma o custo antes de gerar com a Claude.", 402)
     cur = db.episode(n)
@@ -352,13 +323,10 @@ def sub_preview():
         S["uppercase"] = request.args["uppercase"] == "1"
     chars = {k: {"appearance": v["appearance"]} for k, v in memory.characters_map().items()}
     locs = {k: {"layout": v["layout"]} for k, v in memory.locations_map().items()}
-    hero = db.get_state("protagonist") if db.get_state("protagonist") in chars else next(iter(chars))
-    other = next((k for k in chars if k != hero), hero)
-    loc = "rua_glicinias" if "rua_glicinias" in locs else next(iter(locs))
-    tl = [{"start": 0, "dur": 3, "location": loc, "time": "sunset", "mood": "warm",
+    tl = [{"start": 0, "dur": 3, "location": "rua_glicinias", "time": "sunset", "mood": "warm",
            "camera": {"type": "two_shot", "move": "static"},
-           "cast": [{"id": hero, "x": 0.33, "facing": "right"}, {"id": other, "x": 0.68, "facing": "left",
-                                                                 "expression": "happy"}]}]
+           "cast": [{"id": "teo", "x": 0.33, "facing": "right"}, {"id": "celeste", "x": 0.68, "facing": "left",
+                                                                  "expression": "happy"}]}]
     words = [{"text": "Você", "t0": 0.1, "t1": 0.4}, {"text": "é", "t0": 0.4, "t1": 0.55},
              {"text": "a", "t0": 0.55, "t1": 0.65}, {"text": "cara", "t0": 0.65, "t1": 1.0, "emph": True},
              {"text": "de", "t0": 1.0, "t1": 1.1}]

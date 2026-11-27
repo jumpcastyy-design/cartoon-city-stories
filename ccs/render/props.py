@@ -237,7 +237,7 @@ def prop_suitcase(ctx, t, text):
 def prop_newspaper(ctx, t, text):
     ctx.rotate(-0.05)
     toon(ctx, lambda: rrect(ctx, -380, -480, 760, 960, 6), "#efeae0", LW, shadow=0.05)
-    plain_text(ctx, _city_paper(), 0, -380, 52, "#1b1b1b")
+    plain_text(ctx, "GAZETA DE VALMIRA", 0, -380, 52, "#1b1b1b")
     rgba(ctx, "#1b1b1b")
     ctx.rectangle(-340, -350, 680, 6)
     ctx.fill()
@@ -281,7 +281,7 @@ def prop_map(ctx, t, text):
     ctx.move_to(240, -170)
     ctx.line_to(180, -110)
     ctx.stroke()
-    plain_text(ctx, text or _city().upper(), 0, 260, 44, "#5a4a3a", font="Comic Sans MS")
+    plain_text(ctx, text or "VALMIRA", 0, 260, 44, "#5a4a3a", font="Comic Sans MS")
 
 
 def prop_generic(ctx, t, text):
@@ -296,15 +296,3 @@ PROPS = {
     "clock": prop_clock, "hat": prop_hat, "eyes_dark": prop_eyes_dark, "suitcase": prop_suitcase,
     "newspaper": prop_newspaper, "wallet": prop_wallet, "map": prop_map,
 }
-
-
-def _city():
-    try:
-        from .. import db
-        return db.get_state("city_name") or "Valmira"
-    except Exception:  # noqa: BLE001
-        return "Valmira"
-
-
-def _city_paper():
-    return f"GAZETA DE {_city().upper()}"[:26]

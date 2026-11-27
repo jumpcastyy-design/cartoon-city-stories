@@ -3,10 +3,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# Modo "projeto": a Fábrica de Ideias arranca o estúdio com CCS_DATA (pasta de dados do projeto) e
-# CCS_WORLD (world.json com o mundo inventado a partir da ideia). Sem estas variáveis = série de Valmira.
-DATA = Path(os.environ["CCS_DATA"]) if os.environ.get("CCS_DATA") else ROOT / "data"
-WORLD_FILE = Path(os.environ["CCS_WORLD"]) if os.environ.get("CCS_WORLD") else None
+DATA = ROOT / "data"
 EPISODES_DIR = DATA / "episodes"
 CACHE_DIR = DATA / "cache"
 PREVIEWS_DIR = DATA / "previews"

@@ -171,10 +171,6 @@ document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{document.quer
  document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));$('#'+b.dataset.s).classList.add('on');({hist:loadHist,chars:loadChars,locs:loadLocs,mem:loadMem,subs:subPrev}[b.dataset.s]||(()=>{}))()});
 
 async function loadState(){S=await api('/api/state');
- if(S.project){const im=await api('/api/world/reload',{method:'POST',body:{}});if(im.imported&&im.imported.length)toast('Roteiro(s) novo(s): '+im.imported.map(x=>'Ep.'+x.episode).join(', '));
-  $('header h1').textContent=(S.series_title||'Projeto').toUpperCase();document.title=(S.series_title||'Projeto')+' — Estúdio';
-  const eg=$('#engine');if(!eg.querySelector('option[value=chat]')){eg.insertAdjacentHTML('afterbegin','<option value="chat">Claude no chat (grátis)</option>');eg.querySelector('option[value=offline]').remove()}eg.value=S.keys.anthropic?eg.value:'chat';
-  $('#idea').placeholder='Escreve a ideia para este episódio… (o Claude escreve o roteiro no chat)'}
  $('#bEleven').className='badge '+(S.keys.elevenlabs?'ok':'no');$('#bEleven').textContent='ElevenLabs '+(S.keys.elevenlabs?'✓':'✗ sem chave');
  $('#bClaude').className='badge '+(S.keys.anthropic?'ok':'no');$('#bClaude').textContent='Claude '+(S.keys.anthropic?'✓':'✗ sem chave');
  const eps=(await api('/api/episodes')).episodes; const sel=$('#epSel'); sel.innerHTML='';
@@ -206,7 +202,6 @@ $('#btnStory').onclick=async()=>{const body={ep:curEp,idea:$('#idea').value,dura
  if(body.engine==='claude'){const e=await api('/api/story/estimate',{method:'POST',body});if(!e.ok)return toast(e.error);const x=e.estimate;
   if(!await confirmCost('Gerar roteiro com a Claude',`Modelo <b>${x.model}</b><br>~${x.input_tokens} tokens de entrada, até ~${x.output_tokens_max_est} de saída.<br>Custo estimado: <b>≈ US$ ${x.usd_est}</b>`))return;body.confirm=true}
  let r=await api('/api/story/generate',{method:'POST',body});
- if(r.ok&&r.request)return toast(r.message,12000);
  if(r._status===428){if(!await confirmCost('Substituir roteiro?',`O episódio ${curEp} já tem um roteiro. Queres mesmo substituí-lo por um novo?`))return;body.overwrite=true;r=await api('/api/story/generate',{method:'POST',body})}
  if(!r.ok)return toast(r.error,7000);runJob(r.job,async()=>{toast('Roteiro pronto');await loadState();await loadEpisode()})};
 

@@ -5,67 +5,12 @@ from pathlib import Path
 from .. import db
 from ..world_characters import CHARACTERS, ITEMS, RELATIONSHIPS, SERIES
 from ..world_locations import LOCATIONS
-from ..config import WORLD_FILE
 
 EP_DIR = Path(__file__).parent / "episodes"
 
 
-def seed_world():
-    """Modo projeto: carrega o mundo (world.json) e os roteiros (episodios/epNN.json) escritos para esta ideia.
-
-    Personagens e locais são sempre atualizados a partir do ficheiro (assim correções ao mundo entram logo).
-    Roteiros novos entram; roteiros de episódios ainda não produzidos são atualizados."""
-    w = json.loads(WORLD_FILE.read_text(encoding="utf-8"))
-    for c in w.get("characters", []):
-        db.upsert_character(c)
-    for l in w.get("locations", []):
-        db.upsert_location(l)
-    if not db.get_state("seeded"):
-        for r in w.get("relationships", []):
-            a, b, kind, strength, notes = (r + [None] * 5)[:5] if isinstance(r, list) else                 (r["a"], r["b"], r.get("kind"), r.get("strength", 50), r.get("notes"))
-            db.set_relationship(a, b, kind or "", int(strength or 50), notes or "", 0)
-        for it in w.get("items", []):
-            db.x("INSERT OR REPLACE INTO items(id,name,description,owner,status,first_episode) VALUES(?,?,?,?,?,?)",
-                 (it["id"], it.get("name", it["id"]), it.get("description", ""), it.get("owner"),
-                  it.get("status", ""), it.get("first_episode", 0)))
-        for k, v in (w.get("series") or {}).items():
-            db.set_state(k, v)
-        db.set_state("seeded", True)
-    else:
-        for k in ("series_title", "city_name", "premise", "protagonist", "language", "hashtags"):
-            if k in (w.get("series") or {}):
-                db.set_state(k, w["series"][k])
-    return import_world_episodes()
-
-
-def import_world_episodes():
-    """Importa episodios/epNN.json do projeto. Devolve a lista de episódios importados/atualizados."""
-    from .generator import finalize
-    done = []
-    folder = WORLD_FILE.parent / "episodios"
-    for f in sorted(folder.glob("ep*.json")):
-        try:
-            n = int(f.stem[2:])
-        except ValueError:
-            continue
-        cur = db.episode(n)
-        if cur and (cur.get("canon") or cur.get("video_path")):
-            continue
-        mtime = f.stat().st_mtime
-        if cur and cur.get("script") and db.get_state(f"src_mtime_ep{n}") == mtime:
-            continue
-        ep, warns = finalize(json.loads(f.read_text(encoding="utf-8")), n)
-        db.save_episode(n, title=ep["title"], idea=ep.get("logline", ""), duration=ep.get("target_duration", 75),
-                        status="roteiro", script=ep, summary=ep.get("continuity", {}).get("summary"), canon=0)
-        db.set_state(f"src_mtime_ep{n}", mtime)
-        done.append({"episode": n, "title": ep["title"], "warnings": warns})
-    return done
-
-
 def seed(force=False):
     db.init()
-    if WORLD_FILE:
-        return seed_world()
     if db.get_state("seeded") and not force:
         return False
     for c in CHARACTERS:
@@ -109,8 +54,7 @@ def context_for(next_number):
     lines = [f"SÉRIE: {st.get('series_title')} — cidade fictícia de {st.get('city_name')}.",
              f"PREMISSA: {st.get('premise')}",
              f"ESTADO ATUAL: {st.get('current_status')}",
-             *([f"Casa do Teo: {st.get('teo_home')}; emprego: {st.get('teo_job')}; dinheiro: {st.get('teo_money')}"]
-               if st.get("teo_home") else []),
+             f"Casa do Teo: {st.get('teo_home')}; emprego: {st.get('teo_job')}; dinheiro: {st.get('teo_money')}",
              "MISTÉRIOS DA TEMPORADA: " + " | ".join(st.get("season_mysteries", [])),
              "", "PERSONAGENS (ids fixos — usa só estes):"]
     for c in chars:

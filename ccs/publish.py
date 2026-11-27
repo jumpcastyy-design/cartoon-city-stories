@@ -20,27 +20,17 @@ PLATFORMS = {
 BASE_TAGS = ["#cartooncitystories", "#animação", "#historias", "#storytime", "#desenhoanimado", "#serie"]
 
 
-def _series():
-    from . import db
-    name = db.get_state("series_title") or "Cartoon City Stories"
-    base = db.get_state("hashtags") or (BASE_TAGS if name == "Cartoon City Stories" else
-                                        ["#" + "".join(ch for ch in name.lower() if ch.isalnum()), "#animação",
-                                         "#historias", "#storytime", "#desenhoanimado", "#serie"])
-    return name, base
-
-
 def ensure_publish_meta(ep):
     pub = ep.setdefault("publish", {})
     n = ep.get("number", 1)
-    series, base_tags = _series()
     title = ep.get("title", f"Episódio {n}")
-    pub.setdefault("title", f"{title} | {series} Ep.{n}")
+    pub.setdefault("title", f"{title} | Cartoon City Stories Ep.{n}")
     summ = (ep.get("continuity") or {}).get("summary") or ep.get("logline", "")
     ch = (ep.get("continuity") or {}).get("choice") or {}
     q = f" {ch['question']} Comenta!" if ch.get("question") else ""
-    pub.setdefault("description", f"{summ[:400]}{q}\nEpisódio {n} de {series}.")
+    pub.setdefault("description", f"{summ[:400]}{q}\nEpisódio {n} de Cartoon City Stories.")
     tags = pub.get("hashtags") or []
-    for t in base_tags + ["#fyp", "#shorts"]:
+    for t in BASE_TAGS + ["#misterio", "#fyp", "#shorts"]:
         if t not in tags:
             tags.append(t)
     pub["hashtags"] = tags[:12]
@@ -76,16 +66,13 @@ def make_thumbnail(n, ep, timeline, out_jpg):
     chars = {k: {"appearance": v["appearance"]} for k, v in memory.characters_map().items()}
     locs = {k: {"layout": v["layout"]} for k, v in memory.locations_map().items()}
 
-    from . import db
-    hero = db.get_state("protagonist") or "teo"
-
     def score(s):
         cam = s.get("camera", {}).get("type")
         sc = {"close": 5, "extreme_close": 4, "medium": 3, "two_shot": 3}.get(cam, 1)
         if any(c.get("expression") in ("shocked", "surprised", "scared") for c in s.get("cast", [])):
             sc += 3
-        if s.get("camera", {}).get("focus") == hero or (s.get("cast") and s["cast"][0]["id"] == hero
-                                                        and len(s["cast"]) == 1):
+        if s.get("camera", {}).get("focus") == "teo" or (s.get("cast") and s["cast"][0]["id"] == "teo"
+                                                         and len(s["cast"]) == 1):
             sc += 4
         if s.get("prop"):
             sc += 1
@@ -158,7 +145,7 @@ def export_platforms(n, video, meta, d):
     for key, P in PLATFORMS.items():
         pd = exp / key
         pd.mkdir(exist_ok=True)
-        dst = pd / f"{_file_prefix()}_ep{n:02d}_{key}.mp4"
+        dst = pd / f"cartoon_city_ep{n:02d}_{key}.mp4"
         shutil.copyfile(video, dst)
         cover = d / meta.get("cover", "capa.jpg")
         if cover.exists():
@@ -174,13 +161,3 @@ def export_platforms(n, video, meta, d):
             warn = f"Duração {dur:.0f}s acima do máximo de {P['max_s']}s em {P['name']}."
         out[key] = {"platform": P["name"], "video": str(dst), "warning": warn}
     return out
-
-
-def _file_prefix():
-    import re
-    import unicodedata
-    name, _ = _series()
-    t = unicodedata.normalize("NFD", name.lower())
-    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
-    t = re.sub(r"[^a-z0-9]+", "_", t).strip("_")
-    return "cartoon_city" if t == "cartoon_city_stories" else (t[:30] or "serie")

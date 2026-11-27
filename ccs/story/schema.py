@@ -36,17 +36,12 @@ def normalize(ep, characters, locations):
         raise ScriptError("O roteiro não tem beats.")
     out_beats = []
     last_loc = None
-    # protagonista / local por omissão: vêm do mundo (Valmira → teo / rua_glicinias)
-    from .. import db
-    hero = db.get_state("protagonist")
-    hero = hero if hero in chars else next(iter(characters), "teo")
-    first_loc = "rua_glicinias" if "rua_glicinias" in locs else next(iter(locations), "rua_glicinias")
     for i, b in enumerate(ep["beats"]):
         b = dict(b)
         b.setdefault("id", f"b{i + 1:02d}")
         if b.get("location") not in locs:
-            warns.append(f"{b['id']}: local '{b.get('location')}' desconhecido → {last_loc or first_loc}")
-            b["location"] = last_loc or first_loc
+            warns.append(f"{b['id']}: local '{b.get('location')}' desconhecido → {last_loc or 'rua_glicinias'}")
+            b["location"] = last_loc or "rua_glicinias"
         last_loc = b["location"]
         b["time"] = b.get("time") if b.get("time") in TIMES else "day"
         b["mood"] = b.get("mood") if b.get("mood") in MOODS else "neutral"
@@ -56,7 +51,7 @@ def normalize(ep, characters, locations):
             raise ScriptError(f"{b['id']}: narração vazia.")
         nar["delivery"] = nar.get("delivery") if nar.get("delivery") in DELIVERIES else "serious"
         nar["emphasis"] = [w for w in nar.get("emphasis", []) if isinstance(w, str)]
-        nar["speaker"] = nar.get("speaker") if nar.get("speaker") in chars else hero
+        nar["speaker"] = nar.get("speaker") if nar.get("speaker") in chars else "teo"
         b["narration"] = nar
         if b.get("prop"):
             if b["prop"] not in PROPS:
@@ -84,7 +79,7 @@ def normalize(ep, characters, locations):
                     c["x"] = 0.5
                 cast.append(c)
             if not cast:
-                cast = [{"id": nar["speaker"] if nar["speaker"] in chars else hero, "x": 0.5, "action": "idle",
+                cast = [{"id": nar["speaker"] if nar["speaker"] in chars else "teo", "x": 0.5, "action": "idle",
                          "expression": "neutral"}]
                 warns.append(f"{b['id']}: plano sem elenco → {cast[0]['id']}")
             ids = [c["id"] for c in cast]
@@ -142,7 +137,7 @@ Formato JSON de um episódio:
     "events": [{{"description": str, "characters": [ids], "location": id, "importance": 1–3}}],
     "relationships": [{{"a": id, "b": id, "kind": str, "strength": 0–100, "notes": str}}],
     "items": [{{"id": str, "name": str, "owner": id, "status": str, "description": str}}],
-    "state": {{"current_status": str, ...outras chaves de estado da série}},
+    "state": {{"current_status": str, "teo_home": str, "teo_job": str|null, "teo_money": int}},
     "choice": {{"question": str, "options": [str, str, str]}}
   }},
   "publish": {{"title": str, "description": str, "hashtags": [str]}}
